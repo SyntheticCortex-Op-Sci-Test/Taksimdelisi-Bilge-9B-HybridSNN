@@ -48,6 +48,8 @@ Nothing was retrained. The knowledge is Bilge's; what changed is how it is compu
 | Arithmetic energy (original = 100) | 100 | 20 | **8** |
 | TurkishMMLU, 900 hard questions | 46.6% | 45.1% | **43.4%** with silent words on; default setting still running |
 
+**These exam questions are hard for Bilge itself.** The original model answers 481 of the 900 wrong. The SNN (with silent words on) answers 509 wrong, and 84% of those are questions the original gets wrong too. Random guessing would score 20%.
+
 ## Quick start
 
 ```bash

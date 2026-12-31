@@ -34,6 +34,8 @@ The knowledge is Bilge's and is not retrained. What changes is how it is compute
 | Size | 18 GB | 10.8 GB | **10.8 GB** |
 | [TurkishMMLU](https://arxiv.org/abs/2407.12402), 900 hard questions | 46.6% | 45.1% | **43.4%** with silent words on; default setting still running |
 
+**These exam questions are hard for Bilge itself.** The original model answers 481 of the 900 wrong. The SNN (with silent words on) answers 509 wrong, and 84% of those are questions the original gets wrong too. Random guessing would score 20%.
+
 **Does time really matter?** We kept every spike and shuffled only its timing. The model fell apart, so the information really is carried in time.
 
 ![Shuffling only the timing breaks the model](reports/charts/fig3_en.svg)
