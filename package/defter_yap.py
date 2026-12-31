@@ -20,19 +20,24 @@ assert torch.cuda.device_count() == 2, "Choose GPU T4 x2 as the accelerator"
 os.makedirs("/kaggle/temp", exist_ok=True); open("/kaggle/temp/kim.txt", "w").write(kim["name"])
 snapshot_download("BILGEM-AI/Bilge-9B-base", local_dir="/kaggle/temp/Bilge-9B-base", token=okuma)
 print("model indi")'''
-    YUK = '''import base64, json, os
-if not os.path.exists("PAKET_TAMAM"):
-    import shutil; shutil.move("/kaggle/temp/paket", "/kaggle/working/paket"); raise SystemExit("The test failed, nothing was uploaded. The package was kept in the notebook output.")
+    YUK = '''import base64, json, os, shutil
 from kaggle_secrets import UserSecretsClient
 from huggingface_hub import HfApi
-P = "/kaggle/temp/paket"; api = HfApi(token=UserSecretsClient().get_secret("HF_WRITE")); depo = open("/kaggle/temp/kim.txt").read() + "/Taksimdelisi-Bilge-9B-HybridSNN"
-gb = json.load(open(P + "/model.safetensors.index.json"))["metadata"]["total_size"] / 1e9
-s = open("SAYFA.md", encoding="utf-8").read().replace("@BOYUT@", f"{gb:.1f}").replace("@DEPO@", depo); open(P + "/README.md", "w", encoding="utf-8").write(s)
-os.makedirs(P + "/assets", exist_ok=True); open(P + "/assets/comparison.png", "wb").write(base64.b64decode(open("resim.b64").read()))
-assert os.path.exists(P + "/LICENSE") and os.path.exists(P + "/NOTICE"), "Bilge licence files are missing"
-api.create_repo(depo, private=True, exist_ok=True); assert api.model_info(depo).private, "The repository is not private, upload stopped"
-api.upload_folder(folder_path=P, repo_id=depo, commit_message="Bilge-9B weights as a hybrid spiking neural network")
-print("UPLOADED (private): https://huggingface.co/" + depo, f"| {gb:.2f} GB")'''
+P = "/kaggle/temp/paket"
+def sakla(n): shutil.move(P, "/kaggle/working/paket"); print(n, "| The package was kept in the notebook output.")
+def yukle():
+    api = HfApi(token=UserSecretsClient().get_secret("HF_WRITE")); depo = open("/kaggle/temp/kim.txt").read() + "/Taksimdelisi-Bilge-9B-HybridSNN"
+    gb = json.load(open(P + "/model.safetensors.index.json"))["metadata"]["total_size"] / 1e9
+    s = open("SAYFA.md", encoding="utf-8").read().replace("@BOYUT@", f"{gb:.1f}").replace("@DEPO@", depo); open(P + "/README.md", "w", encoding="utf-8").write(s)
+    os.makedirs(P + "/assets", exist_ok=True); open(P + "/assets/comparison.png", "wb").write(base64.b64decode(open("resim.b64").read()))
+    assert os.path.exists(P + "/LICENSE") and os.path.exists(P + "/NOTICE"), "Bilge licence files are missing"
+    api.create_repo(depo, private=True, exist_ok=True); assert api.model_info(depo).private, "The repository is not private, upload stopped"
+    api.upload_folder(folder_path=P, repo_id=depo, commit_message="Bilge-9B weights as a hybrid spiking neural network")
+    print("UPLOADED (private): https://huggingface.co/" + depo, f"| {gb:.2f} GB")
+if not os.path.exists("PAKET_TAMAM"): sakla("The test failed, nothing was uploaded.")
+else:
+    try: yukle()
+    except Exception as e: sakla("Upload error: " + type(e).__name__ + " " + str(e)[:300])'''
     res = base64.b64encode(open(os.path.join(B, "assets", "comparison.png"), "rb").read()).decode()
     yaz(os.path.join(B, "..", "notebooks", "bilge_convert_test_upload.ipynb"), [IND] + KOD + ["%%writefile SAYFA.md\n" + oku(B, "MODEL_CARD.md"), "%%writefile resim.b64\n" + res] + adimlar("/kaggle/temp/Bilge-9B-base", "--parca 8") + [YUK])
     BEN = IND.split("S = UserSecretsClient()")[0] + '''tok = UserSecretsClient().get_secret("HF_TOKEN")   # must be ticked under Add-ons > Secrets

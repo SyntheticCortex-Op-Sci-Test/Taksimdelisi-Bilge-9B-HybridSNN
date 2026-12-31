@@ -1,0 +1,28 @@
+açıldı 53s | 8 bit tensör 252 | darbe ayarı tipi {'torch.float32'}
+katmanların yeri: ['cuda:0', 'cuda:1']
+1) araştırma koduyla aynı mı? (kısa cümleler: bilgi amaçlı; yalnızca doğrudan karşılaştırma CPU'da birebir olmalı)
+  cümle 0                            aynı token %90.0, ortalama fark 0.581 (genlik 242)
+  cümle 0, sessiz kelimeler          aynı token %90.0, ortalama fark 1.753 (genlik 242)
+  cümle 0, önbellekli                aynı token %95.0, ortalama fark 0.570 (genlik 242)
+  cümle 0, gerçek zaman döngüsü      aynı token %90.0, ortalama fark 2.532 (genlik 556)
+  cümle 1                            aynı token %90.5, ortalama fark 0.649 (genlik 237)
+  cümle 1, sessiz kelimeler          aynı token %85.7, ortalama fark 0.549 (genlik 237)
+  cümle 1, önbellekli                aynı token %90.5, ortalama fark 0.801 (genlik 238)
+  cümle 1, gerçek zaman döngüsü      aynı token %90.5, ortalama fark 0.377 (genlik 238)
+  160 token, perplexity: topluca 16.70, tek tek 15.77, gerçek döngü 15.91 | 176s
+  160 token, tek tek                 aynı token %88.1, ortalama fark 0.742 (genlik 474)
+  160 token, gerçek döngü            aynı token %86.3, ortalama fark 1.011 (genlik 474)
+2) metin ve sorular
+  perplexity: orijinal 27.11 | araştırma SNN 28.34 (%+4.5) | paket 28.22 (%+4.1) | orijinalle aynı token %83, araştırmayla %85 | 67s
+  eski sorular (120): aday: orijinal 119, araştırma SNN 116, paket 115 (%96.6) | serbest: orijinal 116, araştırma SNN 113, paket 113 (%97.4) | 63s
+  yeni sorular (271): aday: orijinal 271, araştırma SNN 271, paket 271 (%100.0) | serbest: orijinal 269, araştırma SNN 268, paket 268 (%99.6) | 139s
+3) üretim ve darbe kaydı
+  açık nöron %81, darbe/değer MLP girişi 2.17, MLP çıkışı 0.85
+  modelin kendi yazma ayarları: {'do_sample': True, 'use_cache': True, 'temperature': 0.6, 'top_p': 0.9, 'repetition_penalty': 1.1, 'pad_token_id': 2, 'bos_token_id': 0, 'eos_token_id': [1], '_from_model_config': True}
+  "Türkiye'nin başkenti" -> " Ankara'da, 2010 yılında açılan ve 2011 yılında hizmete giren, 2012 yılında ise 2012" | 1.05 s/token
+  'The capital of Turkey is' -> ' \nA. Ankara\nB. Istanbul\nC. Izmir\nD. Bursa\n\nAnswer: B<|im_end|>' | 1.06 s/token
+  'Bugün hava çok güzel, bu yüzden' -> ' biraz dışarı çıkıp temiz hava almaya karar verdim. Bu yüzden bir parka gittim ve bir banka oturdum. Bir süre sonra,' | 1.06 s/token
+  kendi ayarlarıyla -> " yeni bir oyun oynamaya karar verdik. Bu oyunda her oyuncu iki zar atar ve ardından toplamlarına göre belirli sayıda kare ilerler.\n\nOyuncuların 1'den n'ye kadar numaralandırılmış noktalarda durduğu tek boyutlu doğrusal başlangıç"
+  hızlı mod (early_leaving=False): 0.63 s/token
+  hızlı mod perplexity 27.81
+SONUÇ: PAKET TAMAM

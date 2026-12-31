@@ -31,12 +31,19 @@ def uretim():
     """Sentence writing: generate() must give the same words as a cached generation loop run by hand."""
     print("3) üretim ve darbe kaydı"); S0 = m.config.bos_token_id; bas = lambda q: tok(tok.decode([S0]) + q, return_tensors="pt", add_special_tokens=False)["input_ids"].to(dv)
     m.record_spikes(); m(bas(CUMLE[0]), use_cache=False); s = m.stats; m.record_spikes(False); ort = lambda k: sum(v[k] for v in s.values()) / len(s); print(f"  açık nöron %{100 * ort('open_neurons'):.0f}, darbe/değer MLP girişi {ort('mlp_in'):.2f}, MLP çıkışı {ort('mlp_out'):.2f}"); ozet["acik_noron"] = ort("open_neurons")
+    from transformers import GenerationConfig
+    kendi = m.generation_config; print("  modelin kendi yazma ayarları:", {k: v for k, v in kendi.to_diff_dict().items() if k != "transformers_version"}); m.generation_config = GenerationConfig(eos_token_id=kendi.eos_token_id, pad_token_id=kendi.pad_token_id, bos_token_id=S0)
+    duz = GenerationConfig(max_new_tokens=24, do_sample=False, eos_token_id=kendi.eos_token_id, pad_token_id=kendi.pad_token_id, bos_token_id=S0)      # no penalties on either side, highest scoring word
     for q in ("Türkiye'nin başkenti", "The capital of Turkey is", "Bugün hava çok güzel, bu yüzden"):
-        x = bas(q); t = time.time(); y = m.generate(x, attention_mask=torch.ones_like(x), max_new_tokens=24, do_sample=False); t = (time.time() - t) / max(1, y.shape[1] - x.shape[1]); e = x; r = m(e, use_cache=True)
+        x = bas(q); t = time.time(); y = m.generate(x, attention_mask=torch.ones_like(x), generation_config=duz); t = (time.time() - t) / max(1, y.shape[1] - x.shape[1]); e = x; r = m(e, use_cache=True)
         while e.shape[1] < y.shape[1]:
             k = r.logits[:, -1:].argmax(-1).to(dv); e = torch.cat([e, k], 1); o = r["cache"] if "cache" in r else r["past_key_values"]; r = m(k, past_key_values=o, use_cache=True)
         print("  " + repr(q), "->", repr(tok.decode(y[0][x.shape[1]:])), f"| {t:.2f} s/token", flush=True)
         if not torch.equal(e.cpu(), y.cpu()): hata.append("generate elle üretimle aynı değil: " + repr(tok.decode(e[0][x.shape[1]:])))
+    m.generation_config = kendi; x = bas("Bugün hava çok güzel, bu yüzden"); torch.manual_seed(0); print("  kendi ayarlarıyla ->", repr(tok.decode(m.generate(x, attention_mask=torch.ones_like(x), max_new_tokens=40)[0][x.shape[1]:])), flush=True)
+    m.config.early_leaving = False; t = time.time(); y = m.generate(x, attention_mask=torch.ones_like(x), generation_config=duz); print(f"  hızlı mod (early_leaving=False): {(time.time() - t) / max(1, y.shape[1] - x.shape[1]):.2f} s/token", flush=True)
+    if K and K["parca"]: kay = [F.cross_entropy(m(p[None].to(dv), use_cache=False).logits[0].float().cpu()[:-1], p[1:]).item() for p in K["parca"]]; print(f"  hızlı mod perplexity {math.exp(sum(kay) / len(kay)):.2f}", flush=True)
+    m.config.early_leaving = True
 def bitir(): print("\nSONUÇ:", "PAKET TAMAM" if not hata else "HATA: " + "; ".join(hata)); hata or open("PAKET_TAMAM", "w").write("ok"); sys.exit(bool(hata))
 ozet = {}; print("katmanların yeri:", sorted({str(p.device) for p in m.parameters()}), flush=True)
 if a.asama == "uret": uretim(); bitir()                                 # quick trial: only open the package and write sentences

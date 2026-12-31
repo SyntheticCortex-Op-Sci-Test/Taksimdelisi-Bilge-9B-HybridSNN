@@ -23,6 +23,7 @@ Every file is the direct output of a test. The printed text is in Turkish.
 | `5_denetim.txt` | Real spike loop and shuffled timing |
 | `6_sonme.txt` | Decay by proximity |
 | `7_dil.txt` | Closing language neurons |
+| `8_paket_dogrulama.txt` | The downloadable package checked against the original and the research code |
 
 TurkishMMLU and 2,048-token results for Bilge-9B will be added when the run ends.
 

@@ -46,6 +46,7 @@ Nothing was retrained. The knowledge is Bilge's; what changed is how it is compu
 | Older questions kept | 116 | 116 | **113** |
 | Perplexity (lower is better) | 24.15 | 24.05 | **25.12** |
 | Arithmetic energy (original = 100) | 100 | 20 | **8** |
+| TurkishMMLU, 900 hard questions | 46.6% | 45.1% | **43.4%** with silent words on; default setting still running |
 
 ## Quick start
 
@@ -83,6 +84,12 @@ model.spike_loop = True
 model.config.early_leaving = False
 ```
 
+**Write faster on a GPU** (every neuron listens to the end; same quality, more additions):
+
+```python
+model.config.early_leaving = False
+```
+
 **Let far-away words stay silent** (for long texts):
 
 ```python
@@ -93,7 +100,7 @@ model.config.silent_words = True
 
 - This is a **base model**. It continues your text; it is not a chat assistant.
 - It is a **hybrid**: softmax, normalization, the gate and the output layer work the classic way.
-- The energy figures are **calculated**, not measured, and do not include memory. They matter most on spiking or in-memory hardware. On an ordinary computer or GPU, expect it to be slower than a plain 8-bit model.
+- The energy figures are **calculated**, not measured, and do not include memory. They matter most on spiking or in-memory hardware. On an ordinary computer or GPU, expect it to be slower than a plain 8-bit model: on two T4 GPUs it writes about one token per second, or 0.6 seconds per token in the faster mode above.
 - It needs `transformers` with `trust_remote_code=True`. It does not open in LM Studio or Ollama.
 - Like every language model, it can be wrong or biased. Check important answers.
 
@@ -101,8 +108,21 @@ model.config.silent_words = True
 
 The full story, with the math, every test and what did not work:
 
-- [Report in English (PDF)](Bilge-9B-SNN_Report_EN_Baran-Akyol.pdf)
-- [Rapor, Türkçe (PDF)](Bilge-9B-SNN_Rapor_TR_Baran-Akyol.pdf)
+- [Report in English (PDF)](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_Report_EN_Baran-Akyol.pdf)
+- [Rapor, Türkçe (PDF)](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_Rapor_TR_Baran-Akyol.pdf)
+- [Code, tests and raw results on GitHub](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN)
+
+## About me
+
+I'm **Baran Akyol**. I work on brain-inspired AI. [LinkedIn](https://www.linkedin.com/in/baranakyol)
+
+**[Synthetic Cortex](https://syntheticcortex.dev)** gives local AI models external brain layers: 13 artificial hormones and neurotransmitters, memory, and parallel thinking layers that shape how the model thinks.
+
+**[Generation Network](https://generationnetwork.app)** is the first app built on it, and it runs on your own device. [Download for Android on Google Play](https://play.google.com/store/apps/details?id=app.generationnetwork)
+
+[![Synthetic Cortex intro video](https://img.youtube.com/vi/RGDxVojoVlc/hqdefault.jpg)](https://www.youtube.com/watch?v=RGDxVojoVlc)
+
+*Intro video (in Turkish)*
 
 ## License and credits
 

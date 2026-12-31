@@ -32,7 +32,7 @@ The knowledge is Bilge's and is not retrained. What changes is how it is compute
 | Same next word as the original | 100% | 92% | **84%** |
 | Arithmetic energy (original = 100, calculated) | 100 | 20 | **8** |
 | Size | 18 GB | 10.8 GB | **10.8 GB** |
-| [TurkishMMLU](https://arxiv.org/abs/2407.12402), 900 questions | 46.6% | 45.1% | *running* |
+| [TurkishMMLU](https://arxiv.org/abs/2407.12402), 900 hard questions | 46.6% | 45.1% | **43.4%** with silent words on; default setting still running |
 
 **Does time really matter?** We kept every spike and shuffled only its timing. The model fell apart, so the information really is carried in time.
 
