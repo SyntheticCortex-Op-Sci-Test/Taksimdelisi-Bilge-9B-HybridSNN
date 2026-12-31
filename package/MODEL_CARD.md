@@ -46,9 +46,9 @@ Nothing was retrained. The knowledge is Bilge's; what changed is how it is compu
 | Older questions kept | 116 | 116 | **113** |
 | Perplexity (lower is better) | 24.15 | 24.05 | **25.12** |
 | Arithmetic energy (original = 100) | 100 | 20 | **8** |
-| TurkishMMLU, 900 hard questions | 46.6% | 45.1% | **43.4%** with silent words on; default setting still running |
+| TurkishMMLU, 900 hard questions | 46.6% | 45.1% | **45.4%** |
 
-**These exam questions are hard for Bilge itself.** The original model answers 481 of the 900 wrong. The SNN (with silent words on) answers 509 wrong, and 84% of those are questions the original gets wrong too. Random guessing would score 20%.
+**These exam questions are hard for Bilge itself.** The original model gets 481 of the 900 wrong, more than half. The SNN gets 491 wrong, and 426 of those (87%) are questions the original gets wrong too. The 1.1-point gap is within measurement noise (±2.4). Random guessing would score 20%.
 
 ## Quick start
 
@@ -92,7 +92,7 @@ model.config.early_leaving = False
 model.config.early_leaving = False
 ```
 
-**Let far-away words stay silent** (for long texts):
+**Let far-away words stay silent** (for long texts; off by default, it cost 18 of 900 answers in the hard exam):
 
 ```python
 model.config.silent_words = True

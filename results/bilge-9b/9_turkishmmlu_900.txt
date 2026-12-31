@@ -1,0 +1,9 @@
+900 soru, 5 örnekli
+orijinal    | doğru 419/900 = %46.6 | 2146s
+   Biology %49, Geography %55, Religion and Ethics %63, Philosophy %68, Physics %37, Chemistry %30, Mathematics %27, History %47, Turkish Language and Literature %43
+int8        | doğru 406/900 = %45.1 | orijinale göre -1.4 puan (±2.1) | aynı şıkkı seçme %80.9 | orijinalin doğrularını koruma %86.9 | 2190s
+   Biology %45, Geography %55, Religion and Ethics %60, Philosophy %67, Physics %37, Chemistry %29, Mathematics %29, History %45, Turkish Language and Literature %39
+snn_dikkat  | doğru 391/900 = %43.4 | orijinale göre -3.1 puan (±2.6) | aynı şıkkı seçme %72.1 | orijinalin doğrularını koruma %80.2 | 7896s
+   Biology %46, Geography %48, Religion and Ethics %62, Philosophy %66, Physics %37, Chemistry %28, Mathematics %24, History %42, Turkish Language and Literature %38
+snn         | doğru 409/900 = %45.4 | orijinale göre -1.1 puan (±2.4) | aynı şıkkı seçme %75.3 | orijinalin doğrularını koruma %84.5 | 7422s
+   Biology %48, Geography %53, Religion and Ethics %64, Philosophy %61, Physics %39, Chemistry %27, Mathematics %31, History %43, Turkish Language and Literature %43

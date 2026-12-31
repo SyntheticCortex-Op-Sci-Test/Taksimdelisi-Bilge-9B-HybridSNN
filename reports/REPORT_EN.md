@@ -11,11 +11,12 @@ TÜBİTAK BİLGEM's 9-billion-parameter language model [Bilge-9B-base](https://h
 | Question | Result on Bilge-9B | Type |
 | --- | --- | --- |
 | Does it keep what it knew? | Of the new questions the original answered correctly, 271 of 271 were kept when choosing among candidates and 99.6% of 269 with open answers | measured |
+| What happened in a hard exam? | TurkishMMLU, 900 questions: 419 correct for the original, 409 for the SNN. The difference is 1.1 points, within measurement noise (±2.4) | measured |
 | How much language quality was lost? | Perplexity rose by 4.0% (±1.7; lower is better) | measured |
 | Does time really carry the information? | Yes. When only the timing of the spikes was shuffled, agreement with the original's next token fell from 86% to 9% | measured, 94 tokens |
 | What happened to the energy of the weight computation? | 60% lower than the 8-bit transformer version of the same model, about 92% lower than the 16-bit original | theoretical |
 | How much of the model runs on spikes? | About 87% of the parameters (7.85 of 9.03 billion) | calculated |
-| What happened to the size? | From 18 GB to about 10.8 GB; this gain comes from the 8-bit weights | calculated |
+| What happened to the size? | From 18.06 GB to 10.79 GB; this gain comes from the 8-bit weights | measured |
 | Was training or text needed? | No. Preparation only used random tokens from the model's own vocabulary | method |
 
 Read these results together with four limits:
@@ -23,7 +24,7 @@ Read these results together with four limits:
 - **The 60% is not a battery measurement.** It is calculated from operation counts and ignores memory reads.
 - **The network is a hybrid.** Softmax, normalization, the MLP gate, the embedding and the output layer still use classic computation.
 - **There is no speed advantage on an ordinary computer.** On the small model, the SNN was about 5% slower than the 8-bit transformer.
-- **The questions were easy for Bilge.** The 900-question TurkishMMLU exam was started on 31 December 2026; its result will be added to this report.
+- **Bilge itself gets most of the hard questions wrong.** In the 900-question TurkishMMLU exam, the original made 481 mistakes and the SNN 491. Of the SNN's mistakes, 426 (87%) are on questions the original gets wrong too.
 
 ## What we did differently
 
@@ -47,11 +48,11 @@ The levels high, medium and low are our own judgement, based on the size of the 
 | Advantage | Figure | Source | Type |
 | --- | --- | --- | --- |
 | The weight computation needs far less energy | 60% less than the 8-bit transformer, about 92% less than the 16-bit original (small: 51% less than 8-bit) | SNN; most of the gain over the original is 8-bit | theoretical |
-| Known answers are kept | 271 of 271 with candidates, 268 of 269 open (small: 99.1% / 97.7%) | SNN | measured |
+| Known answers are kept | 271 of 271 with candidates, 268 of 269 open (small: 99.1% / 97.7%); on 900 hard questions the difference is 1.1 points, within measurement noise | SNN | measured |
 | No training or text needed | About 4 minutes of preparation, random tokens only | method | measured |
 | Time really carries the information | Agreement falls from 86% to 9% when timing is shuffled (small: 92% to 0%) | SNN | measured, 94 tokens |
-| Most words stay silent in attention | 86% at 256 tokens, 94.5% at 1,024 tokens; no clear additional loss | SNN | measured |
-| The model gets smaller | 18 GB to about 10.8 GB, roughly 40% | 8-bit | calculated |
+| Most words stay silent in attention | 86% at 256 tokens, 94.5% at 1,024, 96.5% at 2,048; 18 fewer correct answers out of 900 in the hard exam | SNN | measured |
+| The model gets smaller | 18.06 GB to 10.79 GB, 40% | 8-bit | measured |
 
 ### Advantages: medium
 
@@ -76,7 +77,7 @@ The levels high, medium and low are our own judgement, based on the size of the 
 | Resting current | Small, with 25% of neurons open: perplexity from 57.0 to 30.3 | measured |
 | Protecting sensitive layers at equal work | Small: perplexity from 21.3 to 18.1 | measured |
 | Proximity-based decay does not hurt quality | +1.7%, the same as without decay; equal decay for all gives +3.5% | measured |
-| Loss does not grow with longer text | Small: +2.1% at 2,048 tokens, attention rule off | measured, 3 pieces |
+| Loss does not grow with longer text | +2.3% at 2,048 tokens (small: +2.1%), attention rule off | measured, 4 pieces |
 | K values fit in 8 bits | Largest value 64, limit 127; working memory could later be halved | measured |
 | First spiking Bilge | Perplexity from 24.1 to 26.2 with 58% of neurons silent | measured |
 | Language neurons found (independent of the SNN) | Closing 1% of English neurons made 30 of 100 sentences continue in Turkish; 0 with random neurons | measured |
@@ -109,11 +110,11 @@ The levels high, medium and low are our own judgement, based on the size of the 
 | The network is not a full SNN | Softmax, normalization and the output layer are classic |
 | The attention rule is not free on the small model | Loss rose from 2.1% to 5.5% on 2,048-token text |
 | The number of parameters did not fall | 4-bit versions are smaller, about 5 GB |
-| No ready-made package yet | Today the conversion runs in memory with research code |
+| Runs only with Python | The package opens with transformers; it does not open in LM Studio or Ollama |
 
 ## Tests and benchmarks
 
-On Bilge-9B, the selected SNN setting kept the new questions as well as the 8-bit transformer did, but its perplexity was about four points worse. The hard exam on Bilge is still pending.
+On Bilge-9B, the selected SNN setting kept the new questions as well as the 8-bit transformer did, but its perplexity was about four points worse. In the hard 900-question exam it stayed level with the 8-bit transformer.
 
 **What the measures mean**
 
@@ -150,7 +151,26 @@ Reducing the open neurons to 60% saves little energy and almost triples the loss
 
 ### Bilge-9B, TurkishMMLU and long text
 
-The 900-question TurkishMMLU exam and the 2,048-token long-text test were started on Bilge on 31 December 2026. Results will be added in the next version of this report.
+**These questions are hard for Bilge itself.** The original model gets 481 of the 900 questions wrong, more than half. The SNN gets 491 wrong, and 426 of those (87%) are questions the original gets wrong too. Most of the SNN's mistakes come from the difficulty of the questions, not from the conversion.
+
+![In the hard exam the SNN is very close to the original: 409 versus 419 correct](charts/fig6_en.svg)
+
+| TurkishMMLU, 900 questions | Correct | Versus original | Same option chosen | Mistakes the original also makes |
+| --- | --- | --- | --- | --- |
+| Original Bilge | 419 (46.6%) | | | |
+| 8-bit transformer | 406 (45.1%) | −1.4 points (±2.2) | 80.9% | 89% |
+| **SNN, selected setting** | **409 (45.4%)** | **−1.1 points (±2.4)** | **75.3%** | **87%** |
+| SNN + attention rule | 391 (43.4%) | −3.1 points (±2.6) | 72.1% | 84% |
+
+The SNN's difference from the original is within measurement noise. It also answered 3 more questions than the 8-bit transformer, which is not a meaningful difference either. With the attention rule on, there are 18 fewer correct answers, so the rule is off by default in the downloadable model. Random answers would give 20%.
+
+| Long text, 2,048 tokens, 4 pieces | Perplexity | Same token |
+| --- | --- | --- |
+| 8-bit transformer | −0.5% (±1.2) | 93% |
+| **SNN, selected setting** | **+2.3% (±0.6)** | **84%** |
+| SNN + attention rule | +3.5% (±1.0) | 83% |
+
+With the rule on, 96.5% of the words stayed silent in the 2,048-token texts.
 
 ### Small model (Qwen3-0.6B)
 
@@ -448,7 +468,8 @@ The work began on the evening of 30 December 2026 and reached this point with th
 2. **The run of the final system (31 December, 02:21–04:43).** All parts were run together. The results are in "Tests and benchmarks".
 3. **Difference from the small model.** On Bilge the theoretical energy ratio is 0.40 (0.49 on the small model), and the attention rule caused no additional loss on short text.
 4. **The language demo.** With the original Bilge weights, closing 1% of the English-specific neurons made 30 of 100 English sentence starts continue in Turkish, and closing 3% made it 38. With random neurons the count was 0. Many outputs are mixed or repetitive; the neurons were found with Wikipedia text, and the test was not done on the SNN.
-5. **The big exam (31 December, 08:57).** The 900-question TurkishMMLU exam and the 2,048-token text test were started on Bilge. The same tests finished on the small model that morning.
+5. **The big exam (31 December, 08:57).** The 900-question TurkishMMLU exam and the 2,048-token text test took about 6 hours on Bilge. The SNN answered 409 correctly, the original 419.
+6. **The downloadable model (noon, 31 December).** The weights were written to a real 8-bit file: from 18.06 GB to 10.79 GB. In the first attempts, writing sentences and splitting the model across two GPUs failed; both were fixed. The package answered 268 of the 269 known questions.
 
 ## Ideas that failed and mistakes we made
 
@@ -510,7 +531,7 @@ There are predecessors outside SNN research too:
 
 ### Where it stands today
 
-In our own judgement, the work is at the level of a technical report or a workshop paper. Three things are missing for a strong conference paper: a comparison with LAS, SpikeLLM and Kirin under equal conditions, a hard exam on Bilge, and an energy measurement that includes memory. Our literature search was short, and we may have missed similar work.
+In our own judgement, the work is at the level of a technical report or a workshop paper. Two things are missing for a strong conference paper: a comparison with LAS, SpikeLLM and Kirin under equal conditions, and an energy measurement that includes memory. Our literature search was short, and we may have missed similar work.
 
 ## Value in other fields
 
@@ -534,21 +555,20 @@ The results are promising, but they rest on small tests and a theoretical energy
 - **Choice of settings:** settings were chosen on the small model with the old 120 questions. The reliable comparison is the 271-question set that was never used for tuning.
 - **Architecture:** only the Qwen3 architecture and, before it, OPT-125M were tried.
 - **Type of model:** Bilge-9B-base does not chat; it continues the text it is given. No chat version was tested.
-- **Speed:** no speed comparison was made on a GPU.
+- **Speed:** on two T4 GPUs one token takes 1.05 seconds, or 0.63 seconds with early leaving off. No GPU comparison with the 8-bit transformer was made.
 
 Next steps:
 
-- Add Bilge's TurkishMMLU and 2,048-token results to this report
 - Compare with LAS, SpikeLLM and Kirin under equal conditions
 - Compare speed with the 8-bit version in llama.cpp
 - Convert softmax, normalization and the SiLU gate to spikes
 - Measure energy, including memory, in a simulator or on real hardware
 - Repeat the language demo on the SNN
-- Prepare a downloadable package and publish it after informing BİLGEM
+- Inform BİLGEM about the work
 
 ## Reproduction and licence
 
-The results were produced with a single setting; the code has not been published yet. The fields of the setting are, in order, the share of open neurons, the MLP output share, the input shares (attention/MLP) and the listening window.
+The results were produced with a single setting. The code and raw results are [on GitHub](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN). The fields of the setting are, in order, the share of open neurons, the MLP output share, the input shares (attention/MLP) and the listening window.
 
 ```bash
 S=e0.8:0.003:0.001/0.0001:0:1:0:0.5

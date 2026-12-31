@@ -50,6 +50,14 @@ def cizimler(en):
     for j, d, h in [(1, .5, .5), (2, 2.1, 1.3), (3, 5.5, 1.6)]: p += [kutu(382, Y(j), d * 15, 18, RENK[j]), cizgi(382 + (d - h) * 15, Y(j) + 9, 382 + (d + h) * 15, Y(j) + 9, INK), yazi(388 + (d + h) * 15, Y(j) + 13, y(d, 1, "+"))]
     for j, d in enumerate([113.0, 80.5, 84.8]): p += [kutu(580, Y(j), d, 18, RENK[j]), yazi(586 + d, Y(j) + 13, n(d))]
     p += [cizgi(184, 98, 184, 224), cizgi(382, 98, 382, 262), cizgi(580, 98, 580, 262), yazi(24, 296, T("İnce çizgi iki standart hatadır. Küçük model sınavda çoğunlukla tahmin yaptı; sınavda attention kuralı denenmedi.", "The thin line is two standard errors. The small model mostly guessed in the exam; the attention rule was not tried there."), 11, 0, SOLUK)]; F["fig4"] = svg(308, p)
+    # 6: hard exam on Bilge
+    p = [yazi(24, 28, T("Zor sınavda SNN orijinale çok yakın: 419’a karşı 409 doğru", "In the hard exam the SNN is very close to the original: 409 versus 419 correct"), 15, 1)]
+    for x, b, a in [(184, T("TurkishMMLU, doğru cevap", "TurkishMMLU, correct answers"), T("900 zor soru, yüksek iyi", "900 hard questions, higher is better")), (524, T("Uzun metinde perplexity", "Long-text perplexity"), T("değişim, 2.048 token, düşük iyi", "change, 2,048 tokens, lower is better"))]: p += [yazi(x, 64, b, 12, 1), yazi(x, 82, a, 11, 0, SOLUK)]
+    p += [yazi(24, Y(j) + 13, a, 12, j == 2) for j, a in enumerate(ad)]
+    for j, v in enumerate([419, 406, 409, 391]): p += [kutu(184, Y(j), v * .48, 18, RENK[j]), yazi(190 + v * .48, Y(j) + 13, f"{v} ({y(v / 9, 1)})")]
+    p += [cizgi(184 + 180 * .48, 100, 184 + 180 * .48, 266, INK, 1.25, "4 3"), yazi(184 + 180 * .48, 282, T("rastgele cevap %20", "random answers 20%"), 11, 0, SOLUK, "middle"), yazi(530, 121, T("karşılaştırma noktası", "reference point"), 11, 0, SOLUK)]
+    for j, v, h in [(1, -.5, 1.2), (2, 2.3, .6), (3, 3.5, 1.0)]: p += [kutu(524 + min(0, v) * 24, Y(j), abs(v) * 24, 18, RENK[j], 1), cizgi(524 + (v - h) * 24, Y(j) + 9, 524 + (v + h) * 24, Y(j) + 9, INK), yazi(530 + (v + h) * 24, Y(j) + 13, y(abs(v), 1, "−" if v < 0 else "+"))]
+    p += [cizgi(184, 98, 184, 266), cizgi(524, 98, 524, 266), yazi(24, 306, T("Orijinal Bilge 481 soruyu yanlış yapıyor. SNN’in 491 yanlışının 426’sı (%87) orijinalin de yanlışı.", "The original Bilge gets 481 questions wrong. Of the SNN’s 491 mistakes, 426 (87%) are also mistakes of the original."), 11.5, 1), yazi(24, 324, T("İnce çizgi iki standart hatadır.", "The thin line is two standard errors."), 11, 0, SOLUK)]; F["fig6"] = svg(336, p)
     # 5: layer diagram
     ok = f'<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="{EKSEN}"/></marker></defs>'; yol = lambda d: f'<path d="{d}" fill="none" stroke="{EKSEN}" stroke-width="1.25" marker-end="url(#ok)"/>'
     S = [[("RMSNorm", T("ölçek ayarı", "scaling"), "", 0), ("Q, K, V", T("ağırlıklar", "weights read"), T("darbeyle okunur", "by spikes"), 1), ("Q·K, softmax", T("hangi kelime", "which word"), T("ne kadar önemli", "matters how much"), 0), (T("V toplamı", "Sum of V"), T("uzak kelime", "far words"), T("susabilir", "may stay silent"), 1), (T("Çıkış ağırlığı", "Output weight"), T("darbeyle okunur", "read by spikes"), "", 1)],
@@ -74,7 +82,7 @@ def pdf(md, en, cikti):
     bas, md = re.match(r"# (.*)\n([\s\S]*)", md.strip()).groups(); md = re.sub(r"(?<![(\[])(https://bilge\.gov\.tr/license)(?!\))", r"[\1](\1)", md)
     g = MarkdownIt("commonmark").enable("table").render(md)
     g = re.sub(r'<p><img src="(fig\d)"[^>]*></p>', lambda m: f"<figure>{F[m[1]]}</figure>", g); g = re.sub(r'<pre><code class="language-math">([\s\S]*?)</code></pre>', r'<div class="f">\1</div>', g)
-    if "<img" in g or g.count("<figure>") != 5: raise SystemExit(f"grafik eksik: {g.count('<figure>')}")
+    if "<img" in g or g.count("<figure>") != 6: raise SystemExit(f"grafik eksik: {g.count('<figure>')}")
     tarih = "31 December 2026" if en else "31 Aralık 2026"; K = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min"
     s = f"""<!DOCTYPE html><html lang="{'en' if en else 'tr'}"><head><meta charset="utf-8"><title>{html.escape(bas)}</title><meta name="author" content="{YAZAR}"><link rel="stylesheet" href="{K}.css"><script src="{K}.js"></script><style>{STIL}</style></head><body><h1>{html.escape(bas)}</h1><p class="yazar"><b>{YAZAR}</b> · {tarih}</p>{g}
 <script>document.querySelectorAll('.f').forEach(d=>katex.render(d.textContent,d,{{displayMode:true,throwOnError:true,strict:false}}))</script></body></html>"""

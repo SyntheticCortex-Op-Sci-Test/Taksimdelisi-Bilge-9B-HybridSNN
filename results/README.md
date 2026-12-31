@@ -24,8 +24,9 @@ Every file is the direct output of a test. The printed text is in Turkish.
 | `6_sonme.txt` | Decay by proximity |
 | `7_dil.txt` | Closing language neurons |
 | `8_paket_dogrulama.txt` | The downloadable package checked against the original and the research code |
+| `9_turkishmmlu_900.txt`, `tmmlu_cevap_Bilge-9B-base.json` | TurkishMMLU, 900 questions, and the score of every option |
+| `10_uzun_metin_2048.txt`, `11_uzun_metin_2048_attention.txt` | 2,048-token text without and with silent words |
 
-TurkishMMLU and 2,048-token results for Bilge-9B will be added when the run ends.
 
 ## `qwen3-0.6b/`
 

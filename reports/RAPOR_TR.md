@@ -11,11 +11,12 @@ TÜBİTAK BİLGEM’in 9 milyar parametreli dil modeli [Bilge-9B-base](https://h
 | Soru | Bilge-9B’deki sonuç | Tür |
 | --- | --- | --- |
 | Bildiklerini koruyor mu? | Orijinalin bildiği 271 yeni sorunun 271’i adaylar arasından, 269 sorunun %99,6’sı serbest cevapta korundu | ölçüldü |
+| Zor sınavda ne oldu? | TurkishMMLU, 900 soru: orijinal 419, SNN 409 doğru. Fark 1,1 puan, ölçüm oynamasının içinde (±2,4) | ölçüldü |
 | Dil kalitesi ne kadar düştü? | Perplexity %4,0 arttı (±1,7; düşük olan iyidir) | ölçüldü |
 | Bilgiyi gerçekten zaman mı taşıyor? | Evet. Darbelerin yalnızca zamanı karıştırılınca orijinalle aynı tokeni seçme oranı %86’dan %9’a düştü | ölçüldü, 94 token |
 | Ağırlık hesabının enerjisi ne oldu? | Aynı modelin 8 bit transformer hâline göre %60, 16 bit orijinale göre yaklaşık %92 daha az | teorik |
 | Modelin ne kadarı darbeyle çalışıyor? | Parametrelerin yaklaşık %87’si (9,03 milyarın 7,85 milyarı) | hesap |
-| Boyut ne oldu? | 18 GB’tan yaklaşık 10,8 GB’a indi; kazanç 8 bit ağırlıktan geliyor | hesap |
+| Boyut ne oldu? | 18,06 GB’tan 10,79 GB’a indi; kazanç 8 bit ağırlıktan geliyor | ölçüldü |
 | Eğitim veya metin gerekti mi? | Hayır. Hazırlıkta yalnızca modelin kendi kelime tablosundan rastgele tokenlar kullanıldı | yöntem |
 
 Bu sonuçlar dört sınırla birlikte okunmalı:
@@ -23,7 +24,7 @@ Bu sonuçlar dört sınırla birlikte okunmalı:
 - **%60 bir pil ölçümü değil.** İşlem sayısından hesaplandı ve bellek okumalarını saymıyor.
 - **Ağ hibrit.** Softmax, normalizasyon, MLP kapısı, embedding ve çıktı katmanı klasik hesapla çalışıyor.
 - **Normal bilgisayarda hız avantajı yok.** Küçük modelde SNN, 8 bit transformer’dan yaklaşık %5 yavaş çıktı.
-- **Sorular Bilge için kolaydı.** 900 soruluk TurkishMMLU sınavı 31 Aralık 2026’da başlatıldı, sonucu bu rapora eklenecek.
+- **Zor soruların çoğunu Bilge’nin kendisi de yanlış yapıyor.** 900 soruluk TurkishMMLU sınavında orijinal 481, SNN 491 yanlış yaptı. SNN’in yanlışlarının 426’sı (%87) orijinalin de yanlış yaptığı sorular.
 
 ## Neyi farklı yaptık
 
@@ -47,11 +48,11 @@ Yüksek, orta ve düşük düzeyler, etkinin büyüklüğüne ve kanıtına gör
 | Avantaj | Sayı | Nereden? | Tür |
 | --- | --- | --- | --- |
 | Ağırlık hesabı çok daha az enerji istiyor | 8 bit transformer’a göre %60, 16 bit orijinale göre yaklaşık %92 az (küçük: 8 bite göre %51) | SNN; orijinale göre olanın büyük kısmı 8 bit | teorik |
-| Bilinen cevaplar korunuyor | 271 sorunun 271’i aday, 269’un 268’i serbest (küçük: %99,1 / %97,7) | SNN | ölçüldü |
+| Bilinen cevaplar korunuyor | 271 sorunun 271’i aday, 269’un 268’i serbest (küçük: %99,1 / %97,7); 900 zor soruda fark 1,1 puan, ölçüm oynamasının içinde | SNN | ölçüldü |
 | Eğitim ve metin gerekmiyor | Hazırlık yaklaşık 4 dakika, yalnızca rastgele token | yöntem | ölçüldü |
 | Bilgiyi gerçekten zaman taşıyor | Zaman karışınca uyum %86’dan %9’a (küçük: %92’den %0’a) | SNN | ölçüldü, 94 token |
-| Attention’da kelimelerin çoğu susuyor | 256 tokende %86, 1.024 tokende %94,5; belirgin ek kayıp yok | SNN | ölçüldü |
-| Model küçülüyor | 18 GB’tan yaklaşık 10,8 GB’a, yaklaşık %40 | 8 bit | hesap |
+| Attention’da kelimelerin çoğu susuyor | 256 tokende %86, 1.024 tokende %94,5, 2.048 tokende %96,5; zor sınavda 900 soruda 18 doğru daha az | SNN | ölçüldü |
+| Model küçülüyor | 18,06 GB’tan 10,79 GB’a, %40 | 8 bit | ölçüldü |
 
 ### Avantajlar: orta
 
@@ -76,7 +77,7 @@ Yüksek, orta ve düşük düzeyler, etkinin büyüklüğüne ve kanıtına gör
 | Dinlenme akımı | Küçük, nöronların %25’i açıkken: perplexity 57,0’dan 30,3’e | ölçüldü |
 | Hassas katmanları korumak, aynı işle | Küçük: perplexity 21,3’ten 18,1’e | ölçüldü |
 | Yakınlığa bağlı sönme kaliteyi düşürmüyor | +%1,7, sönme yokken de +%1,7; herkese eşit sönmede +%3,5 | ölçüldü |
-| Uzun metinde kayıp büyümüyor | Küçük: 2.048 tokende +%2,1, attention kuralı kapalı | ölçüldü, 3 parça |
+| Uzun metinde kayıp büyümüyor | 2.048 tokende +%2,3 (küçük: +%2,1), attention kuralı kapalı | ölçüldü, 4 parça |
 | K değerleri 8 bite sığıyor | En büyük 64, sınır 127; çalışma belleği ileride yarıya inebilir | ölçüldü |
 | İlk darbeli Bilge | Perplexity 24,1’den 26,2’ye, nöronların %58’i sessiz | ölçüldü |
 | Dil nöronları bulundu (SNN’den bağımsız) | İngilizce nöronların %1’i kapanınca 100 cümlenin 30’u Türkçe devam etti, rastgelede 0 | ölçüldü |
@@ -109,11 +110,11 @@ Yüksek, orta ve düşük düzeyler, etkinin büyüklüğüne ve kanıtına gör
 | Ağ tam SNN değil | Softmax, normalizasyon ve çıktı katmanı klasik |
 | Attention kuralı küçük modelde bedava değil | 2.048 tokenlık metinde kayıp %2,1’den %5,5’e çıktı |
 | Parametre sayısı azalmadı | 4 bit sürümler daha küçük, yaklaşık 5 GB |
-| Hazır paket yok | Dönüşüm bugün araştırma koduyla, bellekte yapılıyor |
+| Yalnızca Python ile çalışıyor | Paket transformers ile açılıyor; LM Studio ve Ollama’da açılmaz |
 
 ## Testler ve benchmarklar
 
-Bilge-9B’de seçilen SNN ayarı yeni soruları 8 bit transformer kadar korudu, ama dil kalitesinde yaklaşık dört puan geride kaldı. Zor sınavın Bilge sonucu bekleniyor.
+Bilge-9B’de seçilen SNN ayarı yeni soruları 8 bit transformer kadar korudu, ama dil kalitesinde yaklaşık dört puan geride kaldı. 900 soruluk zor sınavda ise 8 bit transformer’la aynı düzeyde kaldı.
 
 **Ölçülerin anlamı**
 
@@ -150,7 +151,26 @@ Nöronları %60’a indirmek enerjiye az katkı veriyor, kaybı ise neredeyse ü
 
 ### Bilge-9B, TurkishMMLU ve uzun metin
 
-900 soruluk TurkishMMLU sınavı ve 2.048 tokenlık uzun metin testi 31 Aralık 2026’da Bilge’de başlatıldı. Sonuçlar raporun sonraki sürümüne eklenecek.
+**Bu sorular Bilge’nin kendisi için de zor.** Orijinal model 900 sorunun 481’ini, yani yarısından fazlasını yanlış yapıyor. SNN 491 yanlış yapıyor ve bunların 426’sı (%87) orijinalin de yanlış yaptığı sorular. SNN’in hatalarının büyük kısmı dönüşümden değil, soruların zorluğundan geliyor.
+
+![Zor sınavda SNN orijinale çok yakın: 419’a karşı 409 doğru](charts/fig6_tr.svg)
+
+| TurkishMMLU, 900 soru | Doğru | Orijinale göre | Aynı şıkkı seçme | Yanlışlardan orijinalin de yanlışı |
+| --- | --- | --- | --- | --- |
+| Orijinal Bilge | 419 (%46,6) | | | |
+| 8 bit transformer | 406 (%45,1) | −1,4 puan (±2,2) | %80,9 | %89 |
+| **SNN, seçilen ayar** | **409 (%45,4)** | **−1,1 puan (±2,4)** | **%75,3** | **%87** |
+| SNN + attention kuralı | 391 (%43,4) | −3,1 puan (±2,6) | %72,1 | %84 |
+
+SNN’in orijinalden farkı ölçüm oynamasının içindedir; 8 bit transformer’dan da 3 soru fazla bildi, bu fark da anlamlı değildir. Attention kuralı açılınca 18 doğru daha az geliyor. Bu yüzden indirilen modelde kural kapalı gelir. Rastgele cevap %20 getirirdi.
+
+| Uzun metin, 2.048 token, 4 parça | Perplexity | Aynı token |
+| --- | --- | --- |
+| 8 bit transformer | −%0,5 (±1,2) | %93 |
+| **SNN, seçilen ayar** | **+%2,3 (±0,6)** | **%84** |
+| SNN + attention kuralı | +%3,5 (±1,0) | %83 |
+
+Kural açıkken 2.048 tokenlık metinde kelimelerin %96,5’i sustu.
 
 ### Küçük model (Qwen3-0.6B)
 
@@ -448,7 +468,8 @@ Orijinale kıyasla bellekten okunan ağırlık da azalır: ağırlık başına 1
 2. **Son sistemin koşusu (31 Aralık, 02.21–04.43).** Bütün parçalar birlikte çalıştırıldı. Sonuçlar “Testler ve benchmarklar” bölümünde.
 3. **Küçük modelle farkı.** Bilge’de teorik enerji oranı 0,40 (küçük modelde 0,49) ve attention kuralı kısa metinde ek kayıp getirmedi.
 4. **Dil gösterisi.** Bilge’nin orijinal ağırlıklarında İngilizceye özel nöronların %1’i kapatılınca 100 İngilizce cümle başının 30’u Türkçe devam etti, %3’ü kapatılınca 38’i. Rastgele nöronlarda bu sayı 0’dı. Birçok çıktı karışık veya tekrarlı; nöronlar Vikipedi metniyle bulundu ve test SNN hâlinde yapılmadı.
-5. **Büyük sınav (31 Aralık, 08.57).** 900 soruluk TurkishMMLU ve 2.048 tokenlık metin testi Bilge’de başlatıldı. Aynı testler küçük modelde aynı sabah bitti.
+5. **Büyük sınav (31 Aralık, 08.57).** 900 soruluk TurkishMMLU ve 2.048 tokenlık metin testi Bilge’de yaklaşık 6 saat sürdü. SNN 409, orijinal 419 doğru yaptı.
+6. **İndirilebilir model (31 Aralık öğlen).** Ağırlıklar gerçek 8 bit dosyaya yazıldı: 18,06 GB’tan 10,79 GB’a. İlk denemelerde cümle yazma ve iki GPU’ya bölme hatalı çıktı, ikisi de düzeltildi. Paket, 269 bilinen sorunun 268’ini bildi.
 
 ## Tutmayan fikirler ve yapılan hatalar
 
@@ -510,7 +531,7 @@ SNN dışındaki öncüller de var:
 
 ### Bugünkü düzeyi
 
-Çalışma bugün bir teknik rapor veya atölye bildirisi düzeyindedir; bu bizim değerlendirmemizdir. Güçlü bir konferans makalesi için üç şey eksik: LAS, SpikeLLM ve Kirin ile aynı şartlarda kıyas, Bilge’de zor sınav ve belleği de sayan bir enerji ölçümü. Kaynak taramamız kısaydı, benzer bir çalışmayı kaçırmış olabiliriz.
+Çalışma bugün bir teknik rapor veya atölye bildirisi düzeyindedir; bu bizim değerlendirmemizdir. Güçlü bir konferans makalesi için iki şey eksik: LAS, SpikeLLM ve Kirin ile aynı şartlarda kıyas ve belleği de sayan bir enerji ölçümü. Kaynak taramamız kısaydı, benzer bir çalışmayı kaçırmış olabiliriz.
 
 ## Başka alanlardaki değeri
 
@@ -534,21 +555,20 @@ Sonuçlar umut verici, ama küçük testlere ve teorik bir enerji hesabına daya
 - **Ayar seçimi:** Ayarlar küçük modelde eski 120 soruyla seçildi. Güvenilir karşılaştırma, ayarda kullanılmayan 271 soruluk settir.
 - **Mimari:** Yalnızca Qwen3 mimarisi ve öncesinde OPT-125M denendi.
 - **Model türü:** Bilge-9B-base sohbet etmez, verilen metni sürdürür. Sohbet sürümünde test yapılmadı.
-- **Hız:** GPU’da hız karşılaştırması yapılmadı.
+- **Hız:** İki T4 GPU’da token başına 1,05 saniye, erken bırakma kapalıyken 0,63 saniye sürüyor. GPU’da 8 bit transformer’la kıyas yapılmadı.
 
 Sıradaki işler:
 
-- Bilge’nin TurkishMMLU ve 2.048 tokenlık metin sonuçlarını bu rapora eklemek
 - LAS, SpikeLLM ve Kirin ile aynı şartlarda kıyaslamak
 - llama.cpp’nin 8 bit sürümüyle hız karşılaştırması yapmak
 - Softmax, normalizasyon ve SiLU kapısını darbeye çevirmek
 - Enerjiyi belleği de sayan bir simülatörde veya gerçek donanımda ölçmek
 - Dil gösterisini SNN hâlinde tekrarlamak
-- İndirilebilir paketi hazırlayıp BİLGEM’i bilgilendirdikten sonra yayımlamak
+- BİLGEM’i çalışmadan haberdar etmek
 
 ## Tekrar üretme ve lisans
 
-Sonuçlar tek bir ayarla üretildi; kod henüz yayımlanmadı. Ayarın alanları sırasıyla açık nöron oranı, MLP çıkış payı, giriş payları (attention/MLP) ve dinleme penceresidir.
+Sonuçlar tek bir ayarla üretildi. Kod ve ham sonuçlar [GitHub’da](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN). Ayarın alanları sırasıyla açık nöron oranı, MLP çıkış payı, giriş payları (attention/MLP) ve dinleme penceresidir.
 
 ```bash
 S=e0.8:0.003:0.001/0.0001:0:1:0:0.5

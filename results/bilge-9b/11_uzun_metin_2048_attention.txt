@@ -1,0 +1,4 @@
+tam model ppl 18.30, 4 parça
+hazırlık 74s
+int8                         | kayıp % -0.5 (±1.2) uyum %93 | 67s
+e0.8:0.003:0.001/0.0001:0:1:0:0.5 | kayıp %  3.5 (±1.0) uyum %83 | darbe/değer giriş a 1.53 m 2.13 çıkış 0.81 | sıfır giriş %4 | açık %80 yanlış kapanan %0.00 | toplama/çarpma 1.17 enerji 0.39 | attention: V gönderen kelime %3.5, geç darbe dinleyen %7.9, Q·K toplama/çarpma 0.59 | 229s

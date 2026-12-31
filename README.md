@@ -31,10 +31,12 @@ The knowledge is Bilge's and is not retrained. What changes is how it is compute
 | Perplexity (lower is better) | 24.15 | 24.05 | **25.12** |
 | Same next word as the original | 100% | 92% | **84%** |
 | Arithmetic energy (original = 100, calculated) | 100 | 20 | **8** |
-| Size | 18 GB | 10.8 GB | **10.8 GB** |
-| [TurkishMMLU](https://arxiv.org/abs/2407.12402), 900 hard questions | 46.6% | 45.1% | **43.4%** with silent words on; default setting still running |
+| Size | 18.1 GB | 10.8 GB | **10.8 GB** |
+| [TurkishMMLU](https://arxiv.org/abs/2407.12402), 900 hard questions | 46.6% | 45.1% | **45.4%** |
 
-**These exam questions are hard for Bilge itself.** The original model answers 481 of the 900 wrong. The SNN (with silent words on) answers 509 wrong, and 84% of those are questions the original gets wrong too. Random guessing would score 20%.
+**These exam questions are hard for Bilge itself.** The original model gets 481 of the 900 wrong, more than half. The SNN gets 491 wrong, and 426 of those (87%) are questions the original gets wrong too. The 1.1-point gap is within measurement noise (±2.4). Random guessing would score 20%.
+
+![In the hard exam the SNN is very close to the original](reports/charts/fig6_en.svg)
 
 **Does time really matter?** We kept every spike and shuffled only its timing. The model fell apart, so the information really is carried in time.
 
@@ -45,7 +47,7 @@ The knowledge is Bilge's and is not retrained. What changes is how it is compute
 - About 92% less arithmetic energy than the original, 60% less than the plain 8-bit version (calculated, memory reads not included)
 - 87% of the parameters are read by spikes
 - 19% of the neurons stay silent for each word
-- 86% of the earlier words can stay silent in attention, 94.5% on longer text (optional rule)
+- 86% of the earlier words can stay silent in attention, 96.5% on 2,048-token text (optional rule, off by default: it cost 18 of 900 answers in the hard exam)
 - About 40% smaller, thanks to 8-bit weights
 - No training and no text: preparation takes about 4 minutes on two T4 GPUs and uses only random tokens from the model's own vocabulary
 
@@ -53,7 +55,7 @@ The knowledge is Bilge's and is not retrained. What changes is how it is compute
 
 ## Use the model
 
-The model page and weights are being prepared at `ScortexLabs/Taksimdelisi-Bilge-9B-HybridSNN` on Hugging Face.
+Download it from Hugging Face: **[ScortexLabs/Taksimdelisi-Bilge-9B-HybridSNN](https://huggingface.co/ScortexLabs/Taksimdelisi-Bilge-9B-HybridSNN)** (10.8 GB).
 
 ```python
 import torch
