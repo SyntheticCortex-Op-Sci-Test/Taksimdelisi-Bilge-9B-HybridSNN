@@ -1,0 +1,6 @@
+tam model ppl 54.35, 8 parça
+orijinalin bildiği (aday/serbest): eski set 74/62, 120 soru, yeni set 227/217, 271 soru
+hazırlık 4s
+e0.8:0.003:0.001/0.0001:0:1:0:0.5 | kayıp %  4.6 (±1.6) uyum %85 | darbe/değer giriş a 1.60 m 2.20 çıkış 1.07 | sıfır giriş %4 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.44 enerji 0.49 | attention: V gönderen kelime %14.9, geç darbe dinleyen %26.1, Q·K toplama/çarpma 0.94 | eski set koruma %89.2 / %85.5 | yeni set koruma %97.4 / %96.3 | 381s
+
+[exited with code 0]

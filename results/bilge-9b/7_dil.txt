@@ -1,0 +1,9 @@
+dil ölçeri, gerçek tr metin: 100 cümle, tr 99 en 0 belirsiz 1
+dil ölçeri, gerçek en metin: 100 cümle, tr 0 en 99 belirsiz 1
+kapatılan %0   hiçbiri   | en istem → tr   0 en  98 belirsiz   2 | tr istem → tr  93 en   1 belirsiz   6 (739s)
+kapatılan %1   türkçe    | en istem → tr   0 en  96 belirsiz   4 | tr istem → tr  44 en   3 belirsiz  53 (744s)
+kapatılan %1   ingilizce | en istem → tr  30 en  61 belirsiz   9 | tr istem → tr  98 en   0 belirsiz   2 (744s)
+kapatılan %1   rastgele  | en istem → tr   0 en  94 belirsiz   6 | tr istem → tr  93 en   1 belirsiz   6 (806s)
+kapatılan %3   türkçe    | en istem → tr   0 en  86 belirsiz  14 | tr istem → tr  32 en  12 belirsiz  56 (835s)
+kapatılan %3   ingilizce | en istem → tr  38 en  50 belirsiz  12 | tr istem → tr  98 en   0 belirsiz   2 (835s)
+kapatılan %3   rastgele  | en istem → tr   0 en  97 belirsiz   3 | tr istem → tr  97 en   1 belirsiz   2 (835s)

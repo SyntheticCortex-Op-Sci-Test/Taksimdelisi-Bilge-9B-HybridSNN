@@ -1,0 +1,5 @@
+tam model ppl 26.06, 8 parça
+hazırlık 7s
+e0.8:0.003:0.001/0.0001      | kayıp %  1.7 (±2.3) uyum %84 | darbe/değer giriş a 1.55 m 2.15 çıkış 0.84 | sıfır giriş %4 | açık %81 yanlış kapanan %0.00 | toplama/çarpma 1.61 enerji 0.54 | 24s
+sızıntı 0.7 yakinlik  kayıp %  1.7 (±1.4) uyum %83 | 58s
+sızıntı 0.7 sabit     kayıp %  3.5 (±2.0) uyum %83 | 58s

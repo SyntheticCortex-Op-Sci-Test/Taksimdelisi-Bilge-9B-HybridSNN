@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+*.safetensors
+.cache/
+paket_ozet.json
+PAKET_TAMAM
+.DS_Store

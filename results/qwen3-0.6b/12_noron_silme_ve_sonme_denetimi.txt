@@ -1,0 +1,18 @@
+hazırlık 132s, 8160 rastgele token
+0.1:katlama    | kayıp % 34.9 (±3.3) uyum %64 | yeni set koruma %73.1 / %66.8 | silinen nöron 8601, parametre 3.5% az | 74s
+   katmanlarda silinen %: 0 0 0 0 0 0 0 0 0 0 1 0 2 1 7 26 45 15 23 34 18 17 4 0 1 0 4 80
+0.1:dinlenme   | kayıp % 29.3 (±2.9) uyum %66 | yeni set koruma %73.6 / %69.6 | silinen nöron 8601, parametre 3.3% az | 55s
+   katmanlarda silinen %: 0 0 0 0 0 0 0 0 0 0 1 1 4 2 10 21 41 13 20 35 21 26 8 0 1 0 2 74
+0.1:sıfır      | kayıp % 30.8 (±3.1) uyum %65 | yeni set koruma %73.1 / %68.2 | silinen nöron 8601, parametre 3.5% az | 56s
+   katmanlarda silinen %: 0 0 0 0 0 0 0 0 0 0 1 1 4 2 10 21 41 13 20 35 21 26 8 0 1 0 2 74
+0.2:katlama    | kayıp % 75.6 (±5.0) uyum %52 | yeni set koruma %68.3 / %57.6 | silinen nöron 17203, parametre 7.0% az | 81s
+   katmanlarda silinen %: 0 0 0 0 0 0 0 0 1 2 11 5 20 12 34 54 65 40 46 54 40 40 20 2 7 1 16 90
+=== sönme denetimi
+tam model ppl 54.35, 8 parça
+orijinalin bildiği (aday/serbest): eski set 74/62, 120 soru, yeni set 227/217, 271 soru
+hazırlık 4s
+e0.8:0.003:0.001/0.0001      | kayıp %  3.0 (±0.8) uyum %87 | darbe/değer giriş a 1.60 m 2.20 çıkış 1.07 | sıfır giriş %4 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.72 enerji 0.58 | eski set koruma %91.9 / %91.9 | yeni set koruma %98.7 / %97.7 | 156s
+sızıntı 0.7 sabit     kayıp %  3.6 (±0.8) uyum %86 | eski set koruma %90.5 / %83.9 | yeni set koruma %98.2 / %96.8 | 443s
+sızıntı 0.7 karisik   kayıp %  5.3 (±1.6) uyum %86 | eski set koruma %87.8 / %82.3 | yeni set koruma %96.0 / %94.5 | 455s
+
+[exited with code 0]

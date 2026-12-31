@@ -1,0 +1,6 @@
+tam model ppl 17.26, 1 parça
+hazırlık 7s
+e0.8:0.003:0.001/0.0001      | kayıp %  5.0 (±0.0) uyum %86 | darbe/değer giriş a 1.56 m 2.16 çıkış 0.85 | sıfır giriş %4 | açık %81 yanlış kapanan %0.00 | toplama/çarpma 1.62 enerji 0.54 | 4s
+döngüsüz         kayıp %  6.5 (±0.0) uyum %86 | 1.1s
+GERÇEK DÖNGÜ     kayıp %  2.7 (±0.0) uyum %87 | en büyük bağıl fark {'fark_giris': '7e-03', 'fark_attention': '8e-03', 'fark_cikis': '6e-03'} ortalama adım 10.4 | 7.6s (karşılaştırma dahil)
+zamanı karışık   kayıp %524547.4 (±0.0) uyum %9

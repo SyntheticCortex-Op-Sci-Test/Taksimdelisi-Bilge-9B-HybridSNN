@@ -1,0 +1,5 @@
+tam model ppl 24.15, 16 parça
+orijinalin bildiği (aday/serbest): eski set 119/116, 120 soru, yeni set 271/269, 271 soru
+hazırlık 7s
+e0.8:0.003:0.001/0.0001:0:1:0:0.5 | kayıp %  3.8 (±1.3) uyum %84 | darbe/değer giriş a 1.55 m 2.15 çıkış 0.83 | sıfır giriş %4 | açık %81 yanlış kapanan %0.00 | toplama/çarpma 1.20 enerji 0.40 | attention: V gönderen kelime %14.2, geç darbe dinleyen %26.0, Q·K toplama/çarpma 0.78 | eski set koruma %97.5 / %97.4 | yeni set koruma %100.0 / %99.6 | 345s
+e0.6:0.003:0.001/0.0001:0:1:0:0.5 | kayıp % 11.1 (±2.3) uyum %77 | darbe/değer giriş a 1.52 m 2.13 çıkış 0.69 | sıfır giriş %4 | açık %60 yanlış kapanan %0.00 | toplama/çarpma 1.09 enerji 0.37 | attention: V gönderen kelime %14.5, geç darbe dinleyen %26.5, Q·K toplama/çarpma 0.78 | eski set koruma %97.5 / %97.4 | yeni set koruma %100.0 / %99.6 | 344s

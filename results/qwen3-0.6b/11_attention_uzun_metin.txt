@@ -1,0 +1,13 @@
+orijinal ppl 30.55, 2 parça x 1024 token, son yarısı ölçülüyor
+5:1:0:0.05       | kayıp %  1.5 (en kötü %2.7) uyum %93 | V gönderen kelime %6.2, kesilenlerin payı %7.2 | geç darbeleri dinleyen %100.0 | Q·K toplama/çarpma 2.11 | K en büyük 1258, 127'yi aşan %1.74 | 33s
+5:1:0:0.2        | kayıp %  2.2 (en kötü %2.2) uyum %88 | V gönderen kelime %6.1, kesilenlerin payı %7.2 | geç darbeleri dinleyen %100.0 | Q·K toplama/çarpma 1.45 | K en büyük 315, 127'yi aşan %0.32 | 34s
+5:1:3:0.1        | kayıp %  0.2 (en kötü %0.7) uyum %92 | V gönderen kelime %6.1, kesilenlerin payı %7.3 | geç darbeleri dinleyen %12.6 | Q·K toplama/çarpma 0.81 | K en büyük 629, 127'yi aşan %0.65 | 37s
+5:1:4:0.1        | kayıp %  0.9 (en kötü %1.1) uyum %91 | V gönderen kelime %6.0, kesilenlerin payı %7.5 | geç darbeleri dinleyen %24.4 | Q·K toplama/çarpma 0.73 | K en büyük 629, 127'yi aşan %0.65 | 37s
+5:1:3:0.2        | kayıp %  4.2 (en kötü %5.7) uyum %87 | V gönderen kelime %6.0, kesilenlerin payı %7.6 | geç darbeleri dinleyen %24.8 | Q·K toplama/çarpma 0.64 | K en büyük 314, 127'yi aşan %0.32 | 38s
+7:1:4:0.1        | kayıp % -0.2 (en kötü %0.8) uyum %94 | V gönderen kelime %17.6, kesilenlerin payı %2.2 | geç darbeleri dinleyen %46.2 | Q·K toplama/çarpma 1.03 | K en büyük 629, 127'yi aşan %0.65 | 39s
+
+real	4m1.286s
+user	0m0.030s
+sys	0m0.015s
+
+[exited with code 0]

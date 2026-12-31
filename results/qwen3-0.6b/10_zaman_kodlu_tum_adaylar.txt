@@ -1,0 +1,11 @@
+tam model ppl 54.35, 8 parça
+hazırlık 4s
+int8                         | kayıp %  0.6 (±0.5) uyum %96 | eski set koruma %94.6 / %90.3 | yeni set koruma %99.6 / %99.5 | 66s
+e0.8:0.003:0                 | kayıp %  2.4 (±1.8) uyum %88 | eski set koruma %91.9 / %91.9 | yeni set koruma %99.1 / %98.2 | 91s
+e0.8:0.003:0.001             | kayıp %  3.9 (±1.2) uyum %87 | darbe/değer giriş a 1.60 m 1.64 çıkış 1.07 | sıfır giriş %6 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.51 enerji 0.51 | eski set koruma %87.8 / %83.9 | yeni set koruma %98.7 / %97.2 | 149s
+e0.8:0.003:0.0001            | kayıp %  2.1 (±1.6) uyum %90 | darbe/değer giriş a 2.15 m 2.19 çıkış 1.07 | sıfır giriş %2 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.87 enerji 0.63 | eski set koruma %93.2 / %95.2 | yeni set koruma %99.1 / %98.2 | 148s
+e0.8:0.003:0.001/0.0001:0:1:0:0.5 | kayıp %  4.1 (±1.1) uyum %88 | darbe/değer giriş a 1.60 m 2.20 çıkış 1.07 | sıfır giriş %4 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.44 enerji 0.49 | eski set koruma %93.2 / %91.9 | yeni set koruma %99.1 / %97.7 | 340s
+e0.8:0.003:0.001/0.0001      | kayıp %  3.0 (±0.8) uyum %87 | darbe/değer giriş a 1.60 m 2.20 çıkış 1.07 | sıfır giriş %4 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.72 enerji 0.58 | eski set koruma %91.9 / %91.9 | yeni set koruma %98.7 / %97.7 | 153s
+sızıntı 0.7 yakinlik  kayıp %  2.5 (±1.1) uyum %87 | eski set koruma %97.3 / %93.5 | yeni set koruma %98.2 / %96.8 | 422s
+
+[exited with code 124]

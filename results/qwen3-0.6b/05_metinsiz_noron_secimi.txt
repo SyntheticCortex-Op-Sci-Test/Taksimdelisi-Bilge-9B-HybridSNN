@@ -1,0 +1,21 @@
+hazırlık 18s, metin kullanılmadı
+hepsi açık        | ppl    16.0 uyum %100
+açık %50  sabit     | ppl 3699931.1 uyum %2 (gerçek açık %50)
+açık %50   64 blok  | ppl  3181.7 uyum %8 (gerçek açık %49)
+açık %50  256 blok  | ppl  1951.1 uyum %10 (gerçek açık %50)
+açık %50  özet  64  | ppl  1480.4 uyum %13 (gerçek açık %50)
+açık %50  özet 256  | ppl   168.1 uyum %32 (gerçek açık %50)
+açık %50  sınır     | ppl    80.1 uyum %39 (gerçek açık %50)
+açık %30  sabit     | ppl 1513684068.1 uyum %1 (gerçek açık %30)
+açık %30   64 blok  | ppl  6426.8 uyum %6 (gerçek açık %29)
+açık %30  256 blok  | ppl  4176.5 uyum %6 (gerçek açık %30)
+açık %30  özet  64  | ppl 14944.5 uyum %5 (gerçek açık %30)
+açık %30  özet 256  | ppl   569.4 uyum %17 (gerçek açık %30)
+açık %30  sınır     | ppl   346.3 uyum %24 (gerçek açık %30)
+
+real	1m54.482s
+user	0m0.030s
+sys	0m0.045s
+syntheticcortex/bilge-9b-noron-analizi has status "KernelWorkerStatus.QUEUED"
+
+[exited with code 0]

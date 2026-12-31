@@ -1,0 +1,9 @@
+tam model ppl 54.35, 8 parça
+hazırlık 18s
+e0.8:0.003:0.001/0.0001      | kayıp %  3.0 (±0.8) uyum %87 | darbe/değer giriş a 1.60 m 2.20 çıkış 1.07 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.72 enerji 0.58 | cevap koruma aday %97 serbest %98 | 89s
+e0.8:0.003:0.0001/0.001      | kayıp %  3.2 (±1.7) uyum %87 | darbe/değer giriş a 2.15 m 1.64 çıkış 1.07 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.66 enerji 0.56 | cevap koruma aday %93 serbest %90 | 96s
+e0.8:0.003:0.0003            | kayıp %  3.1 (±1.9) uyum %88 | darbe/değer giriş a 1.89 m 1.93 çıkış 1.07 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.70 enerji 0.57 | cevap koruma aday %89 serbest %87 | 92s
+e0.8:0.003:0.0001            | kayıp %  2.1 (±1.6) uyum %90 | darbe/değer giriş a 2.15 m 2.19 çıkış 1.07 | açık %87 yanlış kapanan %0.00 | toplama/çarpma 1.87 enerji 0.63 | cevap koruma aday %95 serbest %97 | 93s
+e0.8:0.003:0                 | kayıp %  2.4 (±1.8) uyum %88 | cevap koruma aday %93 serbest %92 | 56s
+
+[exited with code 0]

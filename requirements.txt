@@ -1,0 +1,9 @@
+torch>=2.6
+transformers>=4.56
+accelerate
+safetensors
+tokenizers
+huggingface_hub
+numpy
+numba
+markdown-it-py

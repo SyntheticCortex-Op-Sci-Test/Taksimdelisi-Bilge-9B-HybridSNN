@@ -1,0 +1,22 @@
+sizintisiz en buyuk fark 0.0
+sizinti 0.99 ort fark 0.0015 korelasyon 0.9998 susan dongu/formul 0.05/0.04
+sizinti 0.9 ort fark 0.0119 korelasyon 0.9990 susan dongu/formul 0.14/0.13
+sizinti 0.7 ort fark 0.0257 korelasyon 0.9977 susan dongu/formul 0.38/0.38
+sizinti 0.5 ort fark 0.0313 korelasyon 0.9939 susan dongu/formul 0.59/0.59
+transformer süresi 3.6s
+transformer ppl 25.7
+yok      alt=1     T=32  atış=0.5 mlp=0 | ppl      26.3 uyum %87 | sızıntı yok (1.0) | FORMÜL 4.1s
+yok      alt=1     T=32  atış=0.5 mlp=1 | ppl      28.0 uyum %75 | sızıntı yok (1.0) | FORMÜL 4.3s
+yakin    alt=0.99  T=32  atış=0.5 mlp=0 | ppl      26.1 uyum %86 | ort sızıntı 0.9936 | FORMÜL 4.4s
+yakin    alt=0.9   T=32  atış=0.5 mlp=0 | ppl      27.9 uyum %83 | ort sızıntı 0.9374 | döngü  15.5s
+yakin    alt=0.9   T=32  atış=0.5 mlp=0 | ppl      28.4 uyum %79 | ort sızıntı 0.9363 | FORMÜL 4.3s
+yakin    alt=0.5   T=32  atış=0.5 mlp=0 | ppl     900.6 uyum %23 | ort sızıntı 0.6931 | FORMÜL 4.3s
+sabit    alt=0.5   T=32  atış=0.5 mlp=0 | ppl     522.7 uyum %27 | ort sızıntı 0.7013 | FORMÜL 4.3s
+karisik  alt=0.5   T=32  atış=0.5 mlp=0 | ppl     527.0 uyum %23 | ort sızıntı 0.7010 | FORMÜL 4.4s
+
+real	1m19.284s
+user	0m0.046s
+sys	0m0.015s
+syntheticcortex/bilge-9b-noron-analizi has status "KernelWorkerStatus.RUNNING"
+
+[exited with code 0]
