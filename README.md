@@ -130,6 +130,18 @@ File names, option names and printed output are in Turkish; comments are in Engl
 
 The report covers the math, every test, related work and the ideas that failed.
 
+## About me
+
+I'm **Baran Akyol**. I work on brain-inspired AI. [LinkedIn](https://www.linkedin.com/in/baranakyol)
+
+**[Synthetic Cortex](https://syntheticcortex.dev)** gives local AI models external brain layers: 13 artificial hormones and neurotransmitters, memory, and parallel thinking layers that shape how the model thinks.
+
+**[Generation Network](https://generationnetwork.app)** is the first app built on it, and it runs on your own device. [Download for Android on Google Play](https://play.google.com/store/apps/details?id=app.generationnetwork)
+
+[![Synthetic Cortex intro video](https://img.youtube.com/vi/RGDxVojoVlc/hqdefault.jpg)](https://www.youtube.com/watch?v=RGDxVojoVlc)
+
+*Intro video (in Turkish)*
+
 ## License and credits
 
 - **Code:** Apache License 2.0, see [`LICENSE`](LICENSE). Copyright 2026 Baran Akyol.
