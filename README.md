@@ -11,6 +11,8 @@ Made by **Baran Akyol** · Built with Bilge — https://bilge.gov.tr/license
 
 📄 **Two-day report:** [English (PDF)](reports/Bilge-9B-SNN_2-Day_Report_EN_Baran-Akyol.pdf) · [Türkçe (PDF)](reports/Bilge-9B-SNN_2-Gun_Rapor_TR_Baran-Akyol.pdf) · [English (Markdown)](reports/REPORT_DAY2_EN.md) · [Türkçe (Markdown)](reports/RAPOR_GUN2_TR.md)
 
+> **Final edits (2 January 2027).** While merging the two reports into one paper, we made final corrections. The reports stay as published; where they differ, the paper is the valid version. The list of changes and the scripts behind the paper's tables and figures are in [`paper/`](paper).
+
 # Day 2: the full SNN
 
 ![Every part now spikes; the answers and the energy gain were kept](reports/charts/fig7_en.svg)
@@ -151,6 +153,7 @@ Or run the ready notebooks on Kaggle (GPU T4 x2): see [`notebooks/`](notebooks).
 | [`package_full_snn/`](package_full_snn) | Day 2: converter (starts from the published 8-bit hybrid), checker and the `transformers` model code |
 | [`notebooks/`](notebooks) | Kaggle notebooks: convert + test + upload, benchmark, small CPU trial |
 | [`results/`](results) | Raw outputs of every test; day 2 is in [`results/day2/`](results/day2), with the source of every number in [`KANITLAR.md`](results/day2/KANITLAR.md) (Turkish) |
+| [`paper/`](paper) | Scripts that recompute the tables and figures of the paper from the raw outputs, and the list of final edits |
 | [`reports/`](reports) | Two-day report and day 1 report in English and Turkish (PDF and Markdown), charts |
 
 Day 2 files in `src/`:
