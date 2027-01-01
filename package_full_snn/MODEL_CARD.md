@@ -21,6 +21,14 @@ tags:
 
 # SClabs-Bilge.FullSNN
 
+📄 **Day 2 paper, full SNN:** [English (PDF)](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Day_Report_EN_Baran-Akyol.pdf) · [Türkçe (PDF)](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Gun_Rapor_TR_Baran-Akyol.pdf)
+
+📄 **Day 1 paper, hybrid SNN:** [English (PDF)](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_Report_EN_Baran-Akyol.pdf) · [Türkçe (PDF)](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_Rapor_TR_Baran-Akyol.pdf)
+
+*The day 2 paper also contains day 1, with corrections. All four files are in the [`papers`](https://huggingface.co/ScortexLabs/SClabs-Bilge.FullSNN/tree/main/papers) folder of this repository too.*
+
+---
+
 **Bilge-9B's own weights, running as a full spiking neural network. No training.**
 
 Made by **Baran Akyol** · Built with Bilge — https://bilge.gov.tr/license
@@ -44,12 +52,11 @@ Made by **Baran Akyol** · Built with Bilge — https://bilge.gov.tr/license
 
 ![Every part now spikes; the answers and the energy gain were kept](assets/comparison.png)
 
-📄 **Reports and links**
+🔗 **More links**
 
 | | English | Türkçe |
 | --- | --- | --- |
-| **Two-day report** (day 2 first, then day 1, with all corrections) | [PDF](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Day_Report_EN_Baran-Akyol.pdf) · [web page](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/REPORT_DAY2_EN.md) | [PDF](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Gun_Rapor_TR_Baran-Akyol.pdf) · [web sayfası](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/RAPOR_GUN2_TR.md) |
-| **Day 1 report**, as first published | [PDF](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_Report_EN_Baran-Akyol.pdf) · [web page](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/REPORT_EN.md) | [PDF](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_Rapor_TR_Baran-Akyol.pdf) · [web sayfası](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/RAPOR_TR.md) |
+| **Papers as web pages** | [Day 2](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/REPORT_DAY2_EN.md) · [Day 1](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/REPORT_EN.md) | [2. gün](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/RAPOR_GUN2_TR.md) · [1. gün](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/RAPOR_TR.md) |
 | **Day 1 model** (hybrid) | [Taksimdelisi-Bilge-9B-HybridSNN](https://huggingface.co/ScortexLabs/Taksimdelisi-Bilge-9B-HybridSNN) | |
 | **Open lab notebook**, with start and finish times | [Day 1](https://syntheticcortex.dev/research/istanbul-kedisi/#day-1) · [Day 2](https://syntheticcortex.dev/research/istanbul-kedisi/#day-2) | |
 | **Code and raw results** | [GitHub](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN) | [KANITLAR.md](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/results/day2/KANITLAR.md), the source of every number |
