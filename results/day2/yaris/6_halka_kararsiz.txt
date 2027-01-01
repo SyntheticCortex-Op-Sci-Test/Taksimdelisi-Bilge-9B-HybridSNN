@@ -1,0 +1,9 @@
+en yakın arkadaşa yakınlık: ortalama 0.59 | en az bir arkadaşı olan nöron: >=0,85 %4, >=0,75 %12, >=0,60 %47, >=0,50 %74
+hazırlık 17s
+orijinal perplexity 38.00, serbest bilinen 70/91
+bant:0.5:0.2:kendi         | açık nöron % 50.0 | kayıp %     37.6 (±16.4) | aynı token % 63 | bilinen cevap % 91.4 | 51s
+bant:0.5:0.2:arkadas/0.5   | açık nöron % 50.0 | kayıp %     40.0 (±11.7) | aynı token % 62 | bilinen cevap % 82.9 | 100s
+bant:0.5:0.2:arkadas@rast/0.5 | açık nöron % 50.0 | kayıp %     38.5 (±13.0) | aynı token % 63 | bilinen cevap % 82.9 | 91s
+bant:0.5:0.2:ikisi/0.5     | açık nöron % 50.0 | kayıp %     27.9 (±10.3) | aynı token % 64 | bilinen cevap % 87.1 | 87s
+bant:0.5:0.2:ikisi@rast/0.5 | açık nöron % 50.0 | kayıp %     31.9 (±11.8) | aynı token % 63 | bilinen cevap % 88.6 | 80s
+BİTTİ

@@ -1,0 +1,2 @@
+çift hassasiyet, dinle=0: torch.float64 | aynı token %100.0 | KL 0.0e+00 | en büyük puan farkı 0.0e+00 (puanlar 22'a kadar) | 40s
+çift hassasiyet, dinle=0.5: torch.float64 | aynı token %100.0 | KL 0.0e+00 | en büyük puan farkı 0.0e+00 (puanlar 24'a kadar) | 27s

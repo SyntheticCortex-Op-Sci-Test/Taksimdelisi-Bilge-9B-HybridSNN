@@ -1,0 +1,3 @@
+Türkçe ansiklopedi (48 token): aynı token %100.0 | en büyük puan farkı 0.0e+00 (puanlar 26'a kadar) | KL 0.0e+00 | kayıp formül 4.1381, döngü 4.1381 | en çok 14 zaman adımı | 9s / 26s
+İngilizce (40 token): aynı token %100.0 | en büyük puan farkı 0.0e+00 (puanlar 23'a kadar) | KL 0.0e+00 | kayıp formül 2.3481, döngü 2.3481 | en çok 14 zaman adımı | 7s / 23s
+denetim, darbe zamanları karışık: kayıp 16.54 (doğru sırayla 2.35)

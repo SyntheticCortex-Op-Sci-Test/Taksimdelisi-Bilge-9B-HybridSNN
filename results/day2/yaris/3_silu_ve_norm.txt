@@ -1,0 +1,22 @@
+orijinal perplexity 39.16, serbest bilinen 70/91
+dikkat=zaman:1/5                                               | kayıp %     2.3 (±2.1) | aynı token % 89 | bilinen cevap % 97.1 | V  27.1 | 30s
+dikkat=zaman2:2/5                                              | kayıp %     3.2 (±1.8) | aynı token % 84 | bilinen cevap % 95.7 | V  26.5 | 28s
+dikkat=zaman2:4/5                                              | kayıp %     1.6 (±1.6) | aynı token % 90 | bilinen cevap %100.0 | V  27.1 | 25s
+silu=yaris:1                                                   | kayıp %     4.1 (±2.4) | aynı token % 86 | bilinen cevap % 94.3 | V   0.0 | 23s
+silu=yaris:2                                                   | kayıp %    -0.1 (±1.4) | aynı token % 94 | bilinen cevap % 98.6 | V   0.0 | 23s
+silu=yaris2:1                                                  | kayıp %    12.3 (±4.2) | aynı token % 73 | bilinen cevap % 94.3 | V   0.0 | 24s
+silu=yaris2:2                                                  | kayıp %     5.3 (±3.0) | aynı token % 85 | bilinen cevap % 91.4 | V   0.0 | 27s
+silu=yaris2:4                                                  | kayıp %     1.4 (±1.3) | aynı token % 91 | bilinen cevap % 97.1 | V   0.0 | 29s
+silu=relu                                                      | kayıp %7040676.5 (±64.6) | aynı token %  2 | bilinen cevap %  2.9 | V   0.0 | 31s
+giris=toplam                                                   | kayıp %4853874.6 (±90.3) | aynı token %  2 | bilinen cevap % 47.1 | V   0.0 | 30s
+giris=toplam2:1                                                | kayıp %  1779.8 (±308.3) | aynı token % 31 | bilinen cevap % 67.1 | V   0.0 | 29s
+giris=toplam2:2                                                | kayıp %687538.8 (±324.3) | aynı token % 10 | bilinen cevap % 48.6 | V   0.0 | 30s
+giris=toplam2:4                                                | kayıp %3407328.8 (±105.5) | aynı token %  3 | bilinen cevap % 67.1 | V   0.0 | 30s
+qk=sabit                                                       | kayıp % 57181.9 (±125.2) | aynı token % 10 | bilinen cevap %  1.4 | V   0.0 | 27s
+qk=toplam                                                      | kayıp %  7967.4 (±48.2) | aynı token % 14 | bilinen cevap % 60.0 | V   0.0 | 27s
+qk=toplam2:2                                                   | kayıp % 11330.0 (±32.9) | aynı token % 11 | bilinen cevap % 14.3 | V   0.0 | 29s
+qk=toplam2:4                                                   | kayıp %  9486.6 (±47.8) | aynı token % 13 | bilinen cevap % 58.6 | V   0.0 | 29s
+son=toplam2:1                                                  | kayıp %    90.2 (±10.6) | aynı token %100 | bilinen cevap %100.0 | V   0.0 | 29s
+giris=toplam2:4,qk=toplam2:4,son=toplam2:1                     | kayıp %579962.5 (±28.2) | aynı token %  0 | bilinen cevap % 24.3 | V   0.0 | 27s
+giris=toplam2:4,qk=toplam2:4,son=toplam2:1,bas=0               | kayıp %533600.7 (±39.3) | aynı token %  0 | bilinen cevap %  0.0 | V   0.0 | 28s
+BİTTİ

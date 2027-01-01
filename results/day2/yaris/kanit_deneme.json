@@ -1,0 +1,65 @@
+[
+ {
+  "metin": "Türkçe ansiklopedi",
+  "token": 16,
+  "ayni_token": 100.0,
+  "en_buyuk_puan_farki": 1.6144060948832646,
+  "en_buyuk_puan": 21.002114794537306,
+  "kl": 0.012121308112973878,
+  "kayip_formul": 4.675864835849522,
+  "kayip_dongu": 4.678307855596897,
+  "en_cok_zaman_adimi": 14,
+  "sure_formul": 4.624393463134766,
+  "sure_dongu": 12.646631717681885,
+  "sayim": {
+   "n": 1.0,
+   "enerji": 313964.6875,
+   "a_giris": 193026048.0,
+   "donen": 1317120.0,
+   "qk": 758850.0,
+   "cift": 4256.0,
+   "v": 818839.0,
+   "a_cikis": 107573120.0,
+   "mlp_giris": 400811372.0,
+   "kapi": 74608.875,
+   "acik": 0.054211480276925225,
+   "mlp_cikis": 96889152.0,
+   "dinlenme": 3449728.0,
+   "cikti": 295923848.0
+  }
+ },
+ {
+  "metin": "İngilizce",
+  "token": 16,
+  "ayni_token": 100.0,
+  "en_buyuk_puan_farki": 0.0,
+  "en_buyuk_puan": 20.098225131466037,
+  "kl": 0.0,
+  "kayip_formul": 2.05751421235092,
+  "kayip_dongu": 2.05751421235092,
+  "en_cok_zaman_adimi": 14,
+  "sure_formul": 4.4508376121521,
+  "sure_dongu": 12.42850637435913,
+  "sayim": {
+   "n": 1.0,
+   "enerji": 313942.4375,
+   "a_giris": 190737664.0,
+   "donen": 1317120.0,
+   "qk": 784248.0,
+   "cift": 4256.0,
+   "v": 918786.5,
+   "a_cikis": 116679936.0,
+   "mlp_giris": 397884688.0,
+   "kapi": 74020.0625,
+   "acik": 0.0537836438133603,
+   "mlp_cikis": 94920768.0,
+   "dinlenme": 3425216.0,
+   "cikti": 290093304.0
+  }
+ },
+ {
+  "denetim": "son 6 darbe adımının zamanı karışık",
+  "kayip": 16.897664119231383,
+  "dogru_sira": 2.05751421235092
+ }
+]

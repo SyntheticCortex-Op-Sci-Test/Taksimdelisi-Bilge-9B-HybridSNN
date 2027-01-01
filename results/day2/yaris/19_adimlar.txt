@@ -1,0 +1,13 @@
++                                              sapma 0.0004 | aynı % 99 | toplama/çarpma 5.00 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 5.30 | 4s
++ince=0.1                                      sapma 0.0033 | aynı % 96 | toplama/çarpma 4.95 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.022 v 0.013) çıktı 5.30 | 4s
++ince=0.05                                     sapma 0.0010 | aynı % 99 | toplama/çarpma 4.96 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.027 v 0.013) çıktı 5.30 | 4s
++roa=1e-3                                      sapma 0.0031 | aynı % 96 | toplama/çarpma 4.13 (a_giris 0.399 a_cikis 0.692 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 5.30 | 4s
++roa=3e-4                                      sapma 0.0016 | aynı % 97 | toplama/çarpma 4.21 (a_giris 0.472 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 5.30 | 4s
++rom=1e-4                                      sapma 0.0007 | aynı % 99 | toplama/çarpma 3.70 (a_giris 1.261 a_cikis 0.693 kapi_giris 0.416 sinyal_giris 0.416 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 5.30 | 4s
++ro=3e-3                                       sapma 0.0059 | aynı % 95 | toplama/çarpma 4.36 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.200 qk 0.065 v 0.013) çıktı 5.29 | 4s
++vk=1.0                                        sapma 0.0017 | aynı % 98 | toplama/çarpma 4.56 (a_giris 1.261 a_cikis 0.260 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 5.30 | 4s
++vk=2.0                                        sapma 0.0071 | aynı % 96 | toplama/çarpma 4.52 (a_giris 1.261 a_cikis 0.214 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 5.30 | 4s
++roc=1e-4                                      sapma 0.0006 | aynı % 98 | toplama/çarpma 5.00 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 1.96 | 4s
++roc=1e-3                                      sapma 0.0039 | aynı % 95 | toplama/çarpma 5.00 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 1.062 mlp_cikis 0.841 qk 0.065 v 0.013) çıktı 1.33 | 4s
++esik=1,koor=32                                sapma 0.0036 | aynı % 97 | toplama/çarpma 4.81 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 0.925 mlp_cikis 0.757 dinlenme 0.032 qk 0.065 v 0.013) çıktı 5.30 | 4s
++esik=1,koor=8                                 sapma 0.0036 | aynı % 97 | toplama/çarpma 4.80 (a_giris 1.261 a_cikis 0.693 kapi_giris 1.062 sinyal_giris 0.925 mlp_cikis 0.757 dinlenme 0.029 qk 0.065 v 0.013) çıktı 5.29 | 4s

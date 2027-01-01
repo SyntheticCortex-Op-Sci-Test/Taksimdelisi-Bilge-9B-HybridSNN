@@ -1,0 +1,19 @@
+duz                                | Türkçe 47/47 (%100.0) | 26s
+snn                                | Türkçe 44/47 (%93.6) | 27s | öndelikteki oynama (düz 8 bite göre, puan) 1.04, ortalama kayma -0.15
+hepsi=4                            | Türkçe 43/47 (%91.5) | 21s | öndelikteki oynama (düz 8 bite göre, puan) 0.50, ortalama kayma -0.20
+giris=3                            | Türkçe 44/47 (%93.6) | 19s | öndelikteki oynama (düz 8 bite göre, puan) 1.10, ortalama kayma -0.19
+mlp=3                              | Türkçe 43/47 (%91.5) | 20s | öndelikteki oynama (düz 8 bite göre, puan) 0.83, ortalama kayma -0.30
+cikis=3                            | Türkçe 41/47 (%87.2) | 20s | öndelikteki oynama (düz 8 bite göre, puan) 0.67, ortalama kayma -0.20
+kapi=3                             | Türkçe 41/47 (%87.2) | 20s | öndelikteki oynama (düz 8 bite göre, puan) 0.70, ortalama kayma -0.29
+dikkat=3                           | Türkçe 43/47 (%91.5) | 21s | öndelikteki oynama (düz 8 bite göre, puan) 0.69, ortalama kayma -0.28
+esik=0                             | Türkçe 40/47 (%85.1) | 21s | öndelikteki oynama (düz 8 bite göre, puan) 0.78, ortalama kayma -0.33
+p1=8                               | Türkçe 42/47 (%89.4) | 20s | öndelikteki oynama (düz 8 bite göre, puan) 1.39, ortalama kayma -0.33
+pen=14                             | Türkçe 40/47 (%85.1) | 21s | öndelikteki oynama (düz 8 bite göre, puan) 0.74, ortalama kayma -0.25
+rk=64                              | Türkçe 42/47 (%89.4) | 20s | öndelikteki oynama (düz 8 bite göre, puan) 0.77, ortalama kayma -0.25
+rq=512                             | Türkçe 43/47 (%91.5) | 21s | öndelikteki oynama (düz 8 bite göre, puan) 0.60, ortalama kayma -0.26
+r=512                              | Türkçe 36/47 (%76.6) | 20s | öndelikteki oynama (düz 8 bite göre, puan) 1.17, ortalama kayma -0.55
+p2=256                             | Türkçe 42/47 (%89.4) | 20s | öndelikteki oynama (düz 8 bite göre, puan) 1.19, ortalama kayma -0.28
+düz 8 bitte doğru cevabın öndeliği (ortanca puan farkı): Türkçe 1.22, diğerleri 0.00
+  kaçan [dil tr] 'İtalya - dili:' doğru 'İtalyanca', SNN ' Italian' | öndelik düz +1.20, SNN -3.28
+  kaçan [kıta tr] 'Norveç - kıtası:' doğru 'Avrupa', SNN ' Af' | öndelik düz +0.27, SNN -0.83
+  kaçan [kıta tr] 'Vietnam - kıtası:' doğru 'Asya', SNN ' Af' | öndelik düz +0.61, SNN -0.12

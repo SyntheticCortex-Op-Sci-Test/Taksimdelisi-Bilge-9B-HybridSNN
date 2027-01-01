@@ -1,0 +1,23 @@
+{
+ "tmmlu": [
+  445,
+  438,
+  436
+ ],
+ "metin": {
+  "TR": {
+   "TM8": "448 / 442",
+   "TMH": "439 / 437",
+   "TMA": "448 / 423",
+   "TMK": "437 / 425",
+   "TMYORUM": "### TurkishMMLU nasıl okunmalı?\n\n900 soru, beş örnekli, iki ayrı yazımla soruldu: yönergesiz ve başında “doğru cevabını ver” yönergesi olan (1. gündeki yazım). Rastgele cevap %20’dir. Aralıklar, aynı sorulardaki farkın %95 aralığıdır.\n\n| 8 bit modele göre fark, puan | Yönergesiz | Yönergeli | İkisi birlikte |\n| --- | --- | --- | --- |\n| 1. gün hibrit | −1,0 [−2,9; +0,9] | −0,6 [−2,7; +1,5] | −0,8 [−2,5; +0,9] |\n| **Tam SNN, 2. gün** | **0,0 [−1,9; +1,9]** | **−2,1 [−4,3; 0,0]** | **−1,1 [−2,7; +0,6]** |\n\n- Tam SNN ile hibrit arasında fark gösterilemedi: −0,3 puan [−1,7; +1,2].\n- Yönergeli yazımda sınırda bir düşüş var. Yalnızca iyi çıkan yazımı vermek yanıltıcı olurdu, bu yüzden ikisi de burada.\n- Toplam puan yakın olsa da cevaplar birebir aynı değil: tam SNN, 8 bit modelin doğrularının %91,3’ünü (yönergesiz) ve %86,9’unu (yönergeli) korudu. Hibritte bu oranlar %90,8 ve %88,9."
+  },
+  "EN": {
+   "TM8": "448 / 442",
+   "TMH": "439 / 437",
+   "TMA": "448 / 423",
+   "TMK": "437 / 425",
+   "TMYORUM": "### How to read TurkishMMLU\n\n900 questions with five examples, asked with two prompt styles: without an instruction, and with one at the start asking for the correct answer (the day 1 style). Random guessing gives 20%. Ranges are 95% intervals of the difference on the same questions.\n\n| Difference from the 8-bit model, points | Without instruction | With instruction | Both together |\n| --- | --- | --- | --- |\n| Day 1 hybrid | −1.0 [−2.9, +0.9] | −0.6 [−2.7, +1.5] | −0.8 [−2.5, +0.9] |\n| **Full SNN, day 2** | **0.0 [−1.9, +1.9]** | **−2.1 [−4.3, 0.0]** | **−1.1 [−2.7, +0.6]** |\n\n- No difference between the full SNN and the hybrid could be shown: −0.3 points [−1.7, +1.2].\n- With the instruction there is a borderline drop. Giving only the better style would be misleading, so both are here.\n- Even where the totals are close, the answers are not identical: the full SNN kept 91.3% (without) and 86.9% (with instruction) of the 8-bit model’s correct answers. For the hybrid these are 90.8% and 88.9%."
+  }
+ }
+}

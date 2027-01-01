@@ -2,6 +2,8 @@
 
 **Baran Akyol** · 31 December 2026
 
+> **Correction (1 January 2027).** The TurkishMMLU numbers in this report (original 419, 8-bit 406, SNN 409, 391 with the attention rule) are lower than they should be: scores were rounded to 16 bits, so in about 430 of the 900 questions the top options came out equal and the earlier letter was picked. With 32-bit scores the 8-bit model gets 448 right and the hybrid 439 (442 and 437 with the instruction prompt); the original was not measured again. All corrections: [day 2 report](REPORT_DAY2_EN.md#before-reading-the-day-1-report-corrections-and-added-tests). The text below is kept as published.
+
 ## Key results
 
 TÜBİTAK BİLGEM's 9-billion-parameter language model [Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base) was converted into a hybrid SNN without any retraining, and it kept almost all of the knowledge we tested. An SNN (spiking neural network) carries information as +1 and −1 spikes spread over time, instead of passing whole numbers in a single step.

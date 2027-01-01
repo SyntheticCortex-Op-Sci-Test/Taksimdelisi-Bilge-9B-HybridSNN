@@ -1,0 +1,21 @@
+en               | çeşitlilik %  0 | beklenirlik (perplexity)    2.8 | tekrar % 39 | 27s
+       ", Türkiye'nin en büyük şehri, Türkiye'nin en büyük şehri, Türkiye'nin en büyük şehri"
+       'ki 1000000000000000000000'
+gurultu          | çeşitlilik % 96 | beklenirlik (perplexity)   36.8 | tekrar %  1 | 32s
+       ', sen öğrünü zincirlerde pequeño véhicule bazı ft ip sretlerini şenintin sosy' // '! #\n\n #Türkiye #Avrupa #Sehri #İkinciKeşir #Mart #İk'
+       ' tara topuran bir kritic, oynanması süren bir müzik bir saat maka yi nın süreçinin' // " ya da gazle y่อง()['bold']\n\nsyntax: \n0 1 2 3 4 5 "
+yakin 0,1        | çeşitlilik % 86 | beklenirlik (perplexity)    4.7 | tekrar % 19 | 32s
+       ', Aşağıdaki seçeneklerde bulmaya çalışın. Aşağıdaki seçeneklerde bul' // "'de, 2100 yılını tamamlayacak, bir çok 2100 yılı h"
+       ' iki yavru, bir köyde iki yavru, bir köyde iki yav' // ' okuluk, bir köyde okuluk, bir köyde okuluk, bir köyde'
+halka 0,85/0,75  | çeşitlilik % 46 | beklenirlik (perplexity)    3.2 | tekrar % 37 | odak geçişi %1 | 34s
+       ", Türkiye'nin en çokluğundan çok büyük bir şehir, Türkiye'nin en çokluğund" // ", Türkiye'nin en büyük şehri, Türkiye'nin en büyük şehri, Türkiye'nin en büyük şehri"
+       'ki 1000000000000000000000' // 'ki 1000000000000000000000'
+halka 0,5/0,1    | çeşitlilik % 75 | beklenirlik (perplexity)    3.5 | tekrar % 23 | odak geçişi %0 | 30s
+       ", Türkiye'nin en büyük kentlerini, Türkiye'nin en çokluğuna sahip kentler" // ", Türkiye'nin en büyük kıyı, Türkiye'nin en büyük kentlerindeki şehirler,"
+       ', bir köyden bir köyden bir köyden bir köyden bir köyden bir köy' // ', 3000 metreden fazla uzakta bir köyde, köydeki to'
+halka 0,3/0,05   | çeşitlilik % 78 | beklenirlik (perplexity)    3.1 | tekrar % 27 | odak geçişi %0 | 29s
+       "\n\nTürkiye'nin en güzel şehri olarak, Türkiye'nin en güzel şehri olarak, Türkiye'nin en güzel" // ", 2023 yılında Türkiye'nin en büyük şehir ve kahramanlığından önceki"
+       ', bir köyde, bir köyde, bir köyde, bir köyde, bir köy' // ', bir çok köyde, bir çok köyde, bir çok köyde, bir çok köyde'
+rhalka 0,3/0,05  | çeşitlilik % 85 | beklenirlik (perplexity)    2.9 | tekrar % 29 | odak geçişi %0 | 29s
+       ", Türkiye'nin en çoklu kıyı, Türkiye'nin en çoklu kıyı, Türkiye'nin" // "\n\nTürkiye'nin en güzel şehri\n\nTürkiye'nin en güzel şehri\n\nTürkiye'nin en güzel şehri"
+       ' yararlı bir yani bir yani bir yani bir yani bir yani bir yani bir y' // 'ki 1000 kişilere 50000000000000'

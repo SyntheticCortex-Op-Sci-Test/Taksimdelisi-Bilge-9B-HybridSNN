@@ -1,0 +1,4 @@
+düz 8 bit perplexity 42.98, 398 token
+vek=0                              | kayıp %  -1.5 | sapma (KL) 0.0469 | aynı token %88 | toplama 151 | sonuna kadar dinlenen kelime %72 | susan başlık %1 | konuşan 44 | 40s
+vek=1                              | kayıp %  -1.1 | sapma (KL) 0.0476 | aynı token %90 | toplama 151 | sonuna kadar dinlenen kelime %72 | susan başlık %1 | konuşan 44 | 26s
+vek=1,M=64                         | kayıp %   1.3 | sapma (KL) 0.0475 | aynı token %88 | toplama 192 | sonuna kadar dinlenen kelime %100 | susan başlık %0 | konuşan 44 | 19s

@@ -1,0 +1,10 @@
+orijinal perplexity 29.60
+  kendi konum | başlıkların %10'i              | kayıp %      10.7 (±9.4) | aynı token % 83 | 7s
+  kendi konum | başlıkların %25'i              | kayıp %      33.2 (±9.7) | aynı token % 70 | 8s
+  kendi konum | başlıkların %50'i              | kayıp %     162.0 (±30.3) | aynı token % 50 | 8s
+  kendi konum+onem+kopya | başlıkların %10'i   | kayıp %       5.6 (±1.1) | aynı token % 88 | 7s
+  kendi konum+onem+kopya | başlıkların %25'i   | kayıp %      27.0 (±8.9) | aynı token % 76 | 8s
+  kendi konum+onem+kopya | başlıkların %50'i   | kayıp %      76.2 (±12.1) | aynı token % 62 | 10s
+  kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik | başlıkların %10'i | kayıp %       7.7 (±2.4) | aynı token % 89 | 8s
+  kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik | başlıkların %25'i | kayıp %      28.7 (±6.1) | aynı token % 75 | 9s
+  kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik | başlıkların %50'i | kayıp %      77.3 (±17.1) | aynı token % 63 | 9s

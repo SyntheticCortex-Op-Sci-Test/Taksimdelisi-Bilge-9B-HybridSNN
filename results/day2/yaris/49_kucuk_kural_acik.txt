@@ -1,0 +1,9 @@
+kısa %2.0 (±1.1, en kötü %6.1) aynı token %89 | toplama/çarpma 1.45, çıktı 1.86
+yeni 211/216, Türkçe 42/46; eski 52/58, Türkçe 12/15 | toplam doğru yeni 216, eski 54
+uzun 1 2.8
+uzun 2 3.2
+uzun 3 1.9
+uzun 4 1.4
+uzun 5 1.5
+uzun 6 0.6
+uzun %1.9 (±0.8, en kötü %3.2)

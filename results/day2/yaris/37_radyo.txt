@@ -1,0 +1,7 @@
+düz 8 bit perplexity 51.22, 597 token
+adim=10,Rk=16                      | kayıp %   1.8 | sapma (KL) 0.0530 | aynı token %85 | toplama 192 | sonuna kadar dinlenen kelime %100 | susan başlık %0 | konuşan 44 | 55s
+adim=10,Rk=16,M=16,pay=0           | kayıp %   3.9 | sapma (KL) 0.0708 | aynı token %83 | toplama 116 | sonuna kadar dinlenen kelime %48 | susan başlık %2 | konuşan 38 | 41s
+adim=10,Rk=16,M=16,pay=-2          | kayıp %  19.2 | sapma (KL) 0.1824 | aynı token %74 | toplama 84 | sonuna kadar dinlenen kelime %25 | susan başlık %7 | konuşan 23 | 38s
+adim=10,Rk=16,M=16,pay=-4          | kayıp % 119.8 | sapma (KL) 0.8060 | aynı token %49 | toplama 65 | sonuna kadar dinlenen kelime %12 | susan başlık %14 | konuşan 11 | 36s
+adim=10,Rk=16,M=8,pay=2            | kayıp %   5.8 | sapma (KL) 0.0672 | aynı token %83 | toplama 152 | sonuna kadar dinlenen kelime %76 | susan başlık %1 | konuşan 43 | 45s
+adim=10,Rk=16,M=8,pay=-2           | kayıp %  65.7 | sapma (KL) 0.5262 | aynı token %59 | toplama 86 | sonuna kadar dinlenen kelime %37 | susan başlık %10 | konuşan 27 | 39s

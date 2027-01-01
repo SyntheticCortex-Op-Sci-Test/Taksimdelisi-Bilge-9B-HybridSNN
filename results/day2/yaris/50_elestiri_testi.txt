@@ -1,0 +1,6 @@
+8 bit ağırlık                                | kısa kayıp %  0.0 (±0.0) | uzun %  0.0 | korunan cevap 274/274, Türkçe 61/61 | toplam doğru 274 | 200s
+tam SNN (bugünkü)                            | kısa kayıp %  3.6 (±1.5) | uzun %  2.3 | korunan cevap 263/274, Türkçe 54/61 | toplam doğru 270 | 823s
+B1: 8 bit ağırlık + 8 bit sinyal             | kısa kayıp %  4.0 (±1.2) | uzun %  5.1 | korunan cevap 263/274, Türkçe 54/61 | toplam doğru 265 | 229s
+B2: aynısı + susan nöronlar                  | kısa kayıp %  4.1 (±1.1) | uzun %  2.0 | korunan cevap 264/274, Türkçe 56/61 | toplam doğru 268 | açık nöron %87 | 238s
+A: tam SNN, adım ağırlığa katlı, 2'nin katı  | kısa kayıp %  6.5 (±1.7) | uzun %  4.3 | korunan cevap 261/274, Türkçe 50/61 | toplam doğru 269 | 578s
+en büyük ağırlık tam sayısı: 127.0 | toplam 35 dk

@@ -1,0 +1,4 @@
+"Türkiye'nin en kalabalık şehri" -> ", Türkiye'nin en çok insan şehri, Türkiye'nin en çok kahraman şehri, Türkiye'n"
+'The capital of Turkey is' -> ' Ankara, and the capital of the Republic of Turkey is also Ankara. The capital of the Republic of Turkey is also the'
+'Bugün hava çok güzel, bu yüzden' -> ' kışın hava çok daha çok daha çok daha çok daha çok daha çok daha çok daha çok daha çok daha çok'
+{'duz': 41.0, 'dalga+radyo': 46.8, 'dalga': 45.9}

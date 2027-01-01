@@ -1,0 +1,35 @@
+kendi: 66s
+rastgele: 66s
+
+kendi metni: başlığın çıktısındaki hata, susmaya göre (0 = kusursuz, 1 = başlık hiç yok gibi)
+  kendi konum                                                  toplam  0.176 | ortanca başlık  0.653 | hatası %10'un altında olan başlık  14/448
+  kendi konum+onem                                             toplam  0.173 | ortanca başlık  0.720 | hatası %10'un altında olan başlık  15/448
+  kendi konum+onem+kimlik+yakin                                toplam  0.173 | ortanca başlık  0.682 | hatası %10'un altında olan başlık  16/448
+  kendi konum+onem+kimlik+yakin+kopya                          toplam  0.143 | ortanca başlık  0.379 | hatası %10'un altında olan başlık  26/448
+  kendi konum+onem+kimlik+yakin+mercek                         toplam  0.162 | ortanca başlık  0.681 | hatası %10'un altında olan başlık  15/448
+  kendi konum+onem+kimlik+yakin+mercek+kopya                   toplam  0.136 | ortanca başlık  0.385 | hatası %10'un altında olan başlık  24/448
+  rastgele konum                                               toplam  0.201 | ortanca başlık  0.851 | hatası %10'un altında olan başlık  12/448
+  rastgele konum+onem                                          toplam  0.239 | ortanca başlık  0.959 | hatası %10'un altında olan başlık  13/448
+  rastgele konum+onem+kimlik+yakin                             toplam  0.271 | ortanca başlık  1.305 | hatası %10'un altında olan başlık  12/448
+  rastgele konum+onem+kimlik+yakin+kopya                       toplam  0.165 | ortanca başlık  0.657 | hatası %10'un altında olan başlık  12/448
+  rastgele konum+onem+kimlik+yakin+mercek                      toplam  0.292 | ortanca başlık  1.440 | hatası %10'un altında olan başlık  11/448
+  rastgele konum+onem+kimlik+yakin+mercek+kopya                toplam  0.166 | ortanca başlık  0.699 | hatası %10'un altında olan başlık  11/448
+  sus                                                          toplam  1.000 | ortanca başlık  1.000 | hatası %10'un altında olan başlık   0/448
+  yalnız başlangıç                                             toplam  2.362 | ortanca başlık  1.145 | hatası %10'un altında olan başlık   0/448
+
+gerçek metin: başlığın çıktısındaki hata, susmaya göre (0 = kusursuz, 1 = başlık hiç yok gibi)
+  kendi konum                                                  toplam  0.174 | ortanca başlık  0.711 | hatası %10'un altında olan başlık  13/448
+  kendi konum+onem                                             toplam  0.192 | ortanca başlık  0.752 | hatası %10'un altında olan başlık  11/448
+  kendi konum+onem+kimlik+yakin                                toplam  0.205 | ortanca başlık  0.898 | hatası %10'un altında olan başlık  13/448
+  kendi konum+onem+kimlik+yakin+kopya                          toplam  0.147 | ortanca başlık  0.411 | hatası %10'un altında olan başlık  18/448
+  kendi konum+onem+kimlik+yakin+mercek                         toplam  0.198 | ortanca başlık  0.826 | hatası %10'un altında olan başlık  13/448
+  kendi konum+onem+kimlik+yakin+mercek+kopya                   toplam  0.140 | ortanca başlık  0.420 | hatası %10'un altında olan başlık  15/448
+  rastgele konum                                               toplam  0.213 | ortanca başlık  1.093 | hatası %10'un altında olan başlık  11/448
+  rastgele konum+onem                                          toplam  0.308 | ortanca başlık  1.116 | hatası %10'un altında olan başlık  10/448
+  rastgele konum+onem+kimlik+yakin                             toplam  0.366 | ortanca başlık  1.687 | hatası %10'un altında olan başlık  11/448
+  rastgele konum+onem+kimlik+yakin+kopya                       toplam  0.165 | ortanca başlık  0.561 | hatası %10'un altında olan başlık  12/448
+  rastgele konum+onem+kimlik+yakin+mercek                      toplam  0.421 | ortanca başlık  1.915 | hatası %10'un altında olan başlık  11/448
+  rastgele konum+onem+kimlik+yakin+mercek+kopya                toplam  0.169 | ortanca başlık  0.592 | hatası %10'un altında olan başlık  11/448
+  sus                                                          toplam  1.000 | ortanca başlık  1.000 | hatası %10'un altında olan başlık   0/448
+  yalnız başlangıç                                             toplam  2.308 | ortanca başlık  1.073 | hatası %10'un altında olan başlık   1/448
+BİTTİ 207s

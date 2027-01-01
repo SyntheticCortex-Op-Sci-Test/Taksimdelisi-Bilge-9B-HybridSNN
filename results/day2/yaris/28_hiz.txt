@@ -1,0 +1,13 @@
+kütüphaneler 3s
+paket açıldı 2s
+derleme 9s
+düz 8 bit  doğruluk: metin hâli kayıp 2.860, kelime kelime 2.830 | aynı token %96 | KL 3.1e-03
+derleme 7s
+TAM SNN    doğruluk: metin hâli kayıp 2.937, kelime kelime 2.962 | aynı token %91 | KL 4.2e-02
+  düz 8 bit  "Türkiye'nin en kalabalık şehri" -> ", İstanbul, Türkiye'nin en büyük şehri, İstanbul, Türkiye'nin en büyük şehri, İstanbul, Türkiye"
+  TAM SNN    "Türkiye'nin en kalabalık şehri" -> ' olan İstanbul\'da, 2023 yılında başlayacak olan bir proje, "İstanbul\'da'
+  düz 8 bit  'The capital of Turkey is' -> ' Ankara, and the capital of the Republic of Turkey is also Ankara. The capital of the Republic of Turkey is also the'
+  TAM SNN    'The capital of Turkey is' -> ' Ankara, and the capital of the Republic of Turkey is also Ankara. The capital of the Republic of Turkey is also the'
+  düz 8 bit  'Bugün hava çok güzel, bu yüzden' -> ' kendi bir hava durumunu nasıl belirliyorum? Aşağıdaki gibi:\n\n1.'
+  TAM SNN    'Bugün hava çok güzel, bu yüzden' -> ' kendi bir hava durumunu nasıl olabilir? Aşağıdaki gibi:\n\n"İstanbul\'da'
+SÜRE, token başına (ortanca, 6 ölçüm): düz 8 bit 41.4 ms | tam SNN 47.7 ms | oran 1.15

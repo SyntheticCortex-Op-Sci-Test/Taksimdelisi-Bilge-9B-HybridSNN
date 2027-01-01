@@ -1,0 +1,7 @@
+ince=0.05,koor=8,dinle=0.5,p1=2                sapma 0.0367 | aynı % 88 | toplama/çarpma 1.41 (a_giris 0.399 a_cikis 0.260 kapi_giris 0.26
+ince=0.05,koor=8,dinle=0.5,p1=2,rq=64          sapma 0.0215 | aynı % 92 | toplama/çarpma 1.41 (a_giris 0.399 a_cikis 0.260 kapi_giris 0.26
+ince=0.05,koor=8,dinle=0.5,p1=2,rq=64,r=64     sapma 0.0305 | aynı % 91 | toplama/çarpma 1.41 (a_giris 0.399 a_cikis 0.261 kapi_giris 0.26
+ince=0.05,koor=8,dinle=0.5,p1=2,rq=64,r=64,p2=32 sapma 0.0252 | aynı % 93 | toplama/çarpma 1.41 (a_giris 0.399 a_cikis 0.260 kapi_giris 0.
+ince=0.05,koor=8,dinle=0.5,p1=2,rq=64,r=64,p2=32,rk=16 sapma 0.0268 | aynı % 90 | toplama/çarpma 1.41 (a_giris 0.399 a_cikis 0.260 kapi_gi
+ince=0.05,koor=8,dinle=0.5,p1=2,rq=64,r=64,p2=32,rk=16,p1=4 sapma 0.0215 | aynı % 92 | toplama/çarpma 1.41 (a_giris 0.399 a_cikis 0.260 ka
+ince=0.05,koor=8,dinle=0.5,p1=2,rq=64,r=64,p2=32,rk=16,ro=1e-3 sapma 0.0191 | aynı % 92 | toplama/çarpma 1.55 (a_giris 0.399 a_cikis 0.259

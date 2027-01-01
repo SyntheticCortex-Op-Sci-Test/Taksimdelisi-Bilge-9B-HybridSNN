@@ -1,0 +1,17 @@
+orijinal perplexity 39.16, serbest bilinen 70/91
+giris=enerji:1                                                 | kayıp %   210.2 (±22.7) | aynı token % 43 | bilinen cevap % 65.7 | V   0.0 | 27s
+giris=enerji:2                                                 | kayıp %    33.4 (±7.2) | aynı token % 65 | bilinen cevap % 92.9 | V   0.0 | 28s
+giris=enerji:4                                                 | kayıp %     4.2 (±2.2) | aynı token % 82 | bilinen cevap % 94.3 | V   0.0 | 23s
+qk=enerji:1                                                    | kayıp %  3593.3 (±13.9) | aynı token % 16 | bilinen cevap % 18.6 | V   0.0 | 25s
+qk=enerji:2                                                    | kayıp %   286.6 (±41.8) | aynı token % 43 | bilinen cevap % 34.3 | V   0.0 | 23s
+qk=enerji:4                                                    | kayıp %    25.8 (±9.9) | aynı token % 71 | bilinen cevap % 82.9 | V   0.0 | 25s
+giris=tepe                                                     | kayıp %    18.5 (±4.8) | aynı token % 80 | bilinen cevap % 92.9 | V   0.0 | 23s
+qk=tepe                                                        | kayıp %     8.1 (±3.5) | aynı token % 82 | bilinen cevap % 95.7 | V   0.0 | 26s
+giris=enerji:4,qk=enerji:4                                     | kayıp %    33.8 (±6.9) | aynı token % 67 | bilinen cevap % 72.9 | V   0.0 | 25s
+giris=enerji:4,qk=enerji:4,bas=0                               | kayıp %    38.3 (±6.0) | aynı token % 63 | bilinen cevap % 80.0 | V   0.0 | 25s
+silu=yaris2:4,dikkat=zaman2:4/5                                | kayıp %     3.3 (±2.0) | aynı token % 86 | bilinen cevap % 97.1 | V  27.0 | 31s
+silu=yaris2:4,dikkat=zaman2:4/5,giris=enerji:4,qk=enerji:4     | kayıp %    44.9 (±5.8) | aynı token % 64 | bilinen cevap % 82.9 | V  24.8 | 34s
+silu=yaris2:4,dikkat=zaman2:4/5,giris=enerji:4,qk=enerji:4,bas=0 | kayıp %    50.8 (±4.2) | aynı token % 60 | bilinen cevap % 81.4 | V  24.8 | 33s
+silu=yaris2:4,dikkat=zaman2:4/5,giris=enerji:8,qk=enerji:8,bas=0 | kayıp %    11.8 (±3.1) | aynı token % 80 | bilinen cevap % 92.9 | V  26.1 | 34s
+silu=yaris2:8,dikkat=zaman2:8/7,giris=enerji:8,qk=enerji:8,bas=0 | kayıp %     6.9 (±2.8) | aynı token % 82 | bilinen cevap % 98.6 | V  53.8 | 33s
+BİTTİ

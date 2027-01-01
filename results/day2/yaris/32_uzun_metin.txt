@@ -1,0 +1,6 @@
+89293 token metin var
+metin 5: düz 8 bit perplexity 25.27, tam SNN 26.51 | kayıp %4.9 | aynı token %87 | ms/token 50 / 44
+metin 6: düz 8 bit perplexity 25.72, tam SNN 25.64 | kayıp %-0.3 | aynı token %89 | ms/token 46 / 61
+metin 7: düz 8 bit perplexity 21.39, tam SNN 21.88 | kayıp %2.3 | aynı token %89 | ms/token 63 / 70
+metin 8: düz 8 bit perplexity 27.95, tam SNN 28.00 | kayıp %0.1 | aynı token %86 | ms/token 57 / 54
+ORTALAMA kayıp %1.7 (±2.3)

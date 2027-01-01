@@ -1,0 +1,2 @@
+SÜRE (bu bilgisayar, 256 token birlikte, token başına): düz 8 bit 9.4 ms | tam SNN kısayolla 39.3 ms | gerçek darbe döngüsü 249 ms (48 token)
+denetim: darbe zamanları karışınca kayıp 17.65, doğru sırayla 2.30

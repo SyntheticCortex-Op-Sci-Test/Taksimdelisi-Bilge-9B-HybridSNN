@@ -1,0 +1,4 @@
+dinle=0 metin 6: kısayol 4.6176 döngü 4.6359 | aynı token %83.3 | KL 4.2e-02 | en büyük fark 2.6 | adım ort 10.3 en çok 15 | 11s
+dinle=0 metin 7: kısayol 3.3832 döngü 3.4063 | aynı token %89.6 | KL 3.0e-02 | en büyük fark 3 | adım ort 11.2 en çok 20 | 11s
+dinle=0.5 metin 6: kısayol 4.5905 döngü 4.6036 | aynı token %81.2 | KL 7.0e-02 | en büyük fark 4.3 | adım ort 10.3 en çok 15 | 10s
+dinle=0.5 metin 7: kısayol 3.3990 döngü 3.4157 | aynı token %93.8 | KL 3.2e-02 | en büyük fark 3.4 | adım ort 11.2 en çok 20 | 10s

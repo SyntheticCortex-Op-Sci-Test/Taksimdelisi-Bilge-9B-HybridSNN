@@ -1,0 +1,10 @@
+hepsi çok ince (birebir olmalı)              aynı token % 98.0 | sapma (KL) 0.00071 | en çok sapan 0.006
++ yalnız etki eşiği ve dinlenme akımı        aynı token % 95.3 | sapma (KL) 0.00779 | en çok sapan 0.164
++ yalnız konum sinapsları 8 bit              aynı token % 98.4 | sapma (KL) 0.00078 | en çok sapan 0.006
++ yalnız enerji nöronu (giriş 16)            aynı token % 95.3 | sapma (KL) 0.00651 | en çok sapan 0.096
++ yalnız Q ve K enerjisi 16                  aynı token % 93.8 | sapma (KL) 0.01408 | en çok sapan 0.623
++ yalnız softmax yarışı 8, pencere 7         aynı token % 94.9 | sapma (KL) 0.00412 | en çok sapan 0.061
++ yalnız softmax yarışı 1/8, pencere 7       aynı token % 92.6 | sapma (KL) 0.01558 | en çok sapan 0.138
++ yalnız kapı yarışı 8                       aynı token % 96.9 | sapma (KL) 0.00546 | en çok sapan 0.079
++ yalnız darbe incelikleri (dünkü adımlar)   aynı token % 90.2 | sapma (KL) 0.02787 | en çok sapan 0.277
++ darbe incelikleri, 16 bit sınırı           aynı token % 89.8 | sapma (KL) 0.03525 | en çok sapan 1.719

@@ -1,0 +1,4 @@
+koor=8,p1=2,rq=64,r=64,p2=32,rk=16,ince=0.05,dinle=0.5 | kayıp %2.5 (±1.4) | aynı token %87 | toplama/çarpma 1.46, çıktı 1.84 | 166s
+{'a_giris': 0.411, 'a_cikis': 0.249, 'kapi_giris': 0.273, 'sinyal_giris': 0.258, 'mlp_cikis': 0.206, 'dinlenme': 0.016, 'enerji': 0.001, 'donme': 0.001, 'qk': 0.034, 'v': 0.006, 'carpim': 0.0}
+bilinen cevap 209/217 = %96.3 | 161s
+yanlışlar: {'dil tr': 1, 'kıta tr': 4, 'çeviri tr': 2, 'tür tr': 1}

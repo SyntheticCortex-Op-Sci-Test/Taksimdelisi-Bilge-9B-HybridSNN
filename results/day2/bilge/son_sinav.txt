@@ -1,0 +1,11 @@
+model hazır: 36 katman, 4096 boyut, 14336 nöron, torch.float16 | 0.2 dk
+ekran kartı belleği (GB): [9.1, 9.1]
+düz 8 bit | perplexity kısa 23.47, uzun 15.39 | yeni sorular 268/271 (Türkçe 76/79) | eski sorular 117/120 (Türkçe 59/60) | 1.0 dk
+1. gün hibrit | kısa metin kayıp %3.8 (±0.8, en kötü %9.6), aynı token %88 | uzun kayıp %3.1 (±0.9, en kötü %4.0), aynı token %89 | düz modelin bildiğini koruma: yeni 268/268, Türkçe 76/76; eski 113/117, Türkçe 55/59 | toplama/çarpma 1.20, çıktı 0.00, açık nöron %81 | 4.0 dk
+dalga + uzak nöron kuralı | kısa metin kayıp %3.7 (±0.8, en kötü %8.6), aynı token %88 | uzun kayıp %3.5 (±0.7, en kötü %4.7), aynı token %88 | düz modelin bildiğini koruma: yeni 267/268, Türkçe 76/76; eski 116/117, Türkçe 58/59 | toplama/çarpma 1.21, çıktı 2.06, açık nöron %81 | 8.0 dk
+dalga | kısa metin kayıp %3.2 (±0.5, en kötü %5.9), aynı token %89 | uzun kayıp %2.1 (±0.6, en kötü %2.9), aynı token %90 | düz modelin bildiğini koruma: yeni 267/268, Türkçe 76/76; eski 117/117, Türkçe 59/59 | toplama/çarpma 1.63, çıktı 2.06, açık nöron %81 | 10.5 dk
+TurkishMMLU, düz 8 bit: 448/900 doğru | 5 dk, toplam 15.3 dk
+TurkishMMLU, dalga + uzak nöron kuralı: 448/900 doğru | 21 dk, toplam 35.9 dk
+TurkishMMLU, 1. gün hibrit: 439/900 doğru | 15 dk, toplam 50.5 dk
+TurkishMMLU, dalga: 437/900 doğru | 11 dk, toplam 61.2 dk
+BİTTİ 61.2 dk

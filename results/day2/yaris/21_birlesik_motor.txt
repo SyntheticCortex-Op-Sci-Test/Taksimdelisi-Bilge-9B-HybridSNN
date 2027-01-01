@@ -1,0 +1,4 @@
+orijinal perplexity 37.36, bilinen 70/91 | hazırlık 37s
+  int8                                                         | kayıp %   -0.0 (±0.7) | aynı token % 96 | bilinen cevap %100.0 | 28s
+  ince=0.05,koor=8                                             | kayıp %    3.6 (±2.0) | aynı token % 83 | bilinen cevap %100.0 | toplama/çarpma katman 1.72, çıktı 1.84 | konuşan 55, açık %87, darbe 2.20/1.07 | 127s
+  ince=0.05,koor=8,na=1                                        | kayıp %    6.8 (±3.5) | aynı token % 79 | bilinen cevap % 92.9 | toplama/çarpma katman 1.72, çıktı 1.84 | konuşan 55, açık %87, darbe 2.20/1.07 | 107s

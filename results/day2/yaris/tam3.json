@@ -1,0 +1,30 @@
+{
+ "giris=enerji:8,qk=enerji:8,bas=0": {
+  "kayip": 5.555365944028323,
+  "hata": 4.668957591651447,
+  "uyum": 81.7120611667633,
+  "koruma": 91.42857142857143,
+  "kelime": 0.0
+ },
+ "silu=yaris2:8,dikkat=zaman2:8/7,giris=enerji:8,qk=enerji:16,bas=0": {
+  "kayip": 2.8185781203234894,
+  "hata": 1.3481596887023406,
+  "uyum": 86.90012892087302,
+  "koruma": 92.85714285714286,
+  "kelime": 54.830014172054476
+ },
+ "silu=yaris2:8,dikkat=zaman2:8/7,giris=enerji:16,qk=enerji:16,bas=0": {
+  "kayip": 3.1806916326323043,
+  "hata": 1.1078620977577294,
+  "uyum": 87.8080407778422,
+  "koruma": 98.57142857142858,
+  "kelime": 54.66564462298439
+ },
+ "silu=yaris2:4,dikkat=zaman2:4/5,giris=enerji:8,qk=enerji:16,bas=0": {
+  "kayip": 6.788636846618212,
+  "hata": 4.206194754831334,
+  "uyum": 82.61997302373251,
+  "koruma": 91.42857142857143,
+  "kelime": 26.497914101396287
+ }
+}

@@ -1,0 +1,8 @@
+orijinal: öndeki harfle 419, eşitlik paylaştırılınca 420 / 900 (%46.7), eşit çıkan soru 431
+int8: öndeki harfle 406, eşitlik paylaştırılınca 416 / 900 (%46.2), eşit çıkan soru 427
+snn_dikkat: öndeki harfle 391, eşitlik paylaştırılınca 402 / 900 (%44.6), eşit çıkan soru 432
+snn: öndeki harfle 409, eşitlik paylaştırılınca 416 / 900 (%46.2), eşit çıkan soru 448
+int8 - orijinal: -3.9 soru, -0.4 puan [-1.8, 1.0]
+snn - orijinal: -4.0 soru, -0.4 puan [-2.0, 1.1]
+snn_dikkat - orijinal: -18.4 soru, -2.0 puan [-3.7, -0.3]
+snn_dikkat - snn: -14.4 soru, -1.6 puan [-3.3, 0.1]

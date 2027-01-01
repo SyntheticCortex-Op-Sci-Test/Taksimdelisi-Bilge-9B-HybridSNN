@@ -1,0 +1,45 @@
+duz                                | Türkçe 47/79 (%59.5) | 34s | orijinalin bildiklerinden 47/47, bilmediklerinden 0/32
+snn                                | Türkçe 44/79 (%55.7) | 39s | orijinalin bildiklerinden 44/47, bilmediklerinden 0/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.90, ortalama kayma -0.17
+rq=512,r=256,rs=256,p2=256,rk=64   | Türkçe 42/79 (%53.2) | 31s | orijinalin bildiklerinden 40/47, bilmediklerinden 2/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.76, ortalama kayma -0.31
+rq=512,r=256,rs=256,p2=256,rk=64,p1=4 | Türkçe 43/79 (%54.4) | 31s | orijinalin bildiklerinden 42/47, bilmediklerinden 1/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.71, ortalama kayma -0.19
+rq=512,r=256,rs=256,p2=256,rk=64,p1=4,pen=9 | Türkçe 43/79 (%54.4) | 32s | orijinalin bildiklerinden 42/47, bilmediklerinden 1/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.87, ortalama kayma -0.25
+rq=512,r=256,rs=256,p2=256,rk=64,p1=4,pen=9,cikis=2 | Türkçe 42/79 (%53.2) | 31s | orijinalin bildiklerinden 40/47, bilmediklerinden 2/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.65, ortalama kayma -0.26
+rq=512,r=256,rs=256,p2=256,rk=64,p1=4,pen=9,hepsi=2 | Türkçe 42/79 (%53.2) | 32s | orijinalin bildiklerinden 41/47, bilmediklerinden 1/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.72, ortalama kayma -0.24
+rq=512,r=256,rs=256,p2=256,rk=64,p1=8,pen=12,hepsi=4 | Türkçe 45/79 (%57.0) | 33s | orijinalin bildiklerinden 45/47, bilmediklerinden 0/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.45, ortalama kayma -0.05
+rq=512,r=256,rs=256,p2=256,rk=64,p1=8,pen=12,hepsi=4,esik=0 | Türkçe 47/79 (%59.5) | 33s | orijinalin bildiklerinden 46/47, bilmediklerinden 1/32 | öndelikteki oynama (düz 8 bite göre, puan) 0.45, ortalama kayma -0.01
+düz 8 bitte doğru cevabın öndeliği (ortanca puan farkı): Türkçe 0.37, diğerleri 0.00
+  kaçan [dil tr] 'İtalya - dili:' doğru 'İtalyanca', SNN ' Italian' | öndelik düz +1.20, SNN -3.28
+  kaçan [dil tr] 'İran - dili:' doğru 'Farsça', SNN ' İ' | öndelik düz -7.07, SNN -8.65
+  kaçan [dil tr] 'Portekiz - dili:' doğru 'Portekizce', SNN ' Portug' | öndelik düz -1.85, SNN -2.56
+  kaçan [dil tr] 'Polonya - dili:' doğru 'Lehçe', SNN ' Pol' | öndelik düz -18.82, SNN -20.24
+  kaçan [dil tr] 'İsveç - dili:' doğru 'İsveççe', SNN ' İ' | öndelik düz -3.46, SNN -2.62
+  kaçan [dil tr] 'Türkiye - dili:' doğru 'Türkçe', SNN ' Turkish' | öndelik düz -1.15, SNN -1.86
+  kaçan [dil tr] 'Mısır - dili:' doğru 'Arapça', SNN ' M' | öndelik düz -6.92, SNN -6.64
+  kaçan [kıta tr] 'Mısır - kıtası:' doğru 'Afrika', SNN ' As' | öndelik düz -0.84, SNN -0.70
+  kaçan [kıta tr] 'Fas - kıtası:' doğru 'Afrika', SNN ' Av' | öndelik düz -0.80, SNN -0.56
+  kaçan [kıta tr] 'Pakistan - kıtası:' doğru 'Asya', SNN ' Af' | öndelik düz -1.38, SNN -0.99
+  kaçan [kıta tr] 'Norveç - kıtası:' doğru 'Avrupa', SNN ' Af' | öndelik düz +0.27, SNN -0.83
+  kaçan [kıta tr] 'Etiyopya - kıtası:' doğru 'Afrika', SNN ' As' | öndelik düz -0.55, SNN -0.58
+  kaçan [kıta tr] 'Vietnam - kıtası:' doğru 'Asya', SNN ' Af' | öndelik düz +0.61, SNN -0.12
+  kaçan [kıta tr] 'Brezilya - kıtası:' doğru 'Amerika', SNN ' Af' | öndelik düz -0.44, SNN -1.02
+  kaçan [kıta tr] 'Kanada - kıtası:' doğru 'Amerika', SNN ' A' | öndelik düz -0.91, SNN -1.07
+  kaçan [çeviri tr] 'Türkçe: sarı - İngilizce:' doğru 'yellow', SNN ' green' | öndelik düz -2.36, SNN -2.04
+  kaçan [çeviri tr] 'Türkçe: siyah - İngilizce:' doğru 'black', SNN ' green' | öndelik düz -3.83, SNN -4.41
+  kaçan [çeviri tr] 'Türkçe: kedi - İngilizce:' doğru 'cat', SNN ' animal' | öndelik düz -0.96, SNN -0.41
+  kaçan [çeviri tr] 'Türkçe: ay - İngilizce:' doğru 'moon', SNN ' day' | öndelik düz -5.65, SNN -5.97
+  kaçan [çeviri tr] 'Türkçe: el - İngilizce:' doğru 'hand', SNN ' blue' | öndelik düz -10.92, SNN -11.51
+  kaçan [çeviri tr] 'Türkçe: balık - İngilizce:' doğru 'fish', SNN ' food' | öndelik düz -1.03, SNN -2.12
+  kaçan [çeviri tr] 'Türkçe: deniz - İngilizce:' doğru 'sea', SNN ' ocean' | öndelik düz -0.46, SNN -0.55
+  kaçan [çeviri tr] 'Türkçe: at - İngilizce:' doğru 'horse', SNN ' at' | öndelik düz -8.30, SNN -8.00
+  kaçan [tür tr] 'kırmızı - türü:' doğru 'renk', SNN ' k' | öndelik düz -1.46, SNN -1.66
+  kaçan [tür tr] 'muz - türü:' doğru 'meyve', SNN ' m' | öndelik düz -1.20, SNN -1.28
+  kaçan [tür tr] 'mavi - türü:' doğru 'renk', SNN ' k' | öndelik düz -1.26, SNN -2.04
+  kaçan [tür tr] 'yeşil - türü:' doğru 'renk', SNN ' k' | öndelik düz -2.11, SNN -2.08
+  kaçan [tür tr] 'sarı - türü:' doğru 'renk', SNN ' k' | öndelik düz -1.87, SNN -1.58
+  kaçan [tür tr] 'mor - türü:' doğru 'renk', SNN ' me' | öndelik düz -2.85, SNN -3.00
+  kaçan [tür tr] 'üzüm - türü:' doğru 'meyve', SNN ' k' | öndelik düz -0.37, SNN -0.11
+  kaçan [tür tr] 'kiraz - türü:' doğru 'meyve', SNN ' hay' | öndelik düz -0.19, SNN -0.10
+  kaçan [tür tr] 'turuncu - türü:' doğru 'renk', SNN ' k' | öndelik düz -3.52, SNN -3.56
+  kaçan [sonraki tr] 'Çarşamba gününden sonraki gün:' doğru 'Perşembe', SNN ' P' | öndelik düz -0.30, SNN -0.62
+  kaçan [sonraki tr] 'Cuma gününden sonraki gün:' doğru 'Cumartesi', SNN ' P' | öndelik düz -1.47, SNN -2.83
+  kaçan [sonraki tr] 'Pazar gününden sonraki gün:' doğru 'Pazartesi', SNN ' C' | öndelik düz -2.56, SNN -1.96

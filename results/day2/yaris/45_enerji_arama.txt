@@ -1,0 +1,10 @@
+597 token, düz 8 bit perplexity 47.0
+pen=0                                        | sapma 0.0405 | kayıp %  2.5 | toplama/çarpma 1.75 (a_giris 0.428 a_cikis 0.247 kapi 0.439 sinyal 0.383 mlp_cikis 0.207 dinlenme 0.015 qk 0.015 v 0.011) | açık %87 | 63s
+pen=0.25                                     | sapma 0.0422 | kayıp %  3.3 | toplama/çarpma 1.59 (a_giris 0.428 a_cikis 0.247 kapi 0.344 sinyal 0.320 mlp_cikis 0.207 dinlenme 0.015 qk 0.015 v 0.011) | açık %87 | 42s
+pen=0.5                                      | sapma 0.0502 | kayıp %  4.0 | toplama/çarpma 1.46 (a_giris 0.428 a_cikis 0.247 kapi 0.274 sinyal 0.260 mlp_cikis 0.207 dinlenme 0.015 qk 0.015 v 0.011) | açık %87 | 46s
+pen=0,giris=0.5                              | sapma 0.0663 | kayıp %  6.2 | toplama/çarpma 1.66 (a_giris 0.341 a_cikis 0.248 kapi 0.439 sinyal 0.383 mlp_cikis 0.207 dinlenme 0.015 qk 0.015 v 0.011) | açık %87 | 41s
+pen=0,mlp=0.5                                | sapma 0.0484 | kayıp %  3.6 | toplama/çarpma 1.62 (a_giris 0.428 a_cikis 0.247 kapi 0.374 sinyal 0.327 mlp_cikis 0.207 dinlenme 0.014 qk 0.015 v 0.011) | açık %87 | 37s
+pen=0,dikkat=0.5                             | sapma 0.0489 | kayıp %  3.3 | toplama/çarpma 1.70 (a_giris 0.428 a_cikis 0.205 kapi 0.439 sinyal 0.383 mlp_cikis 0.207 dinlenme 0.015 qk 0.015 v 0.011) | açık %87 | 36s
+pen=0,cikis=0.7                              | sapma 0.0624 | kayıp %  1.5 | toplama/çarpma 1.72 (a_giris 0.428 a_cikis 0.247 kapi 0.439 sinyal 0.383 mlp_cikis 0.179 dinlenme 0.015 qk 0.015 v 0.011) | açık %87 | 36s
+pen=0,cikis=1.5                              | sapma 0.0389 | kayıp %  0.3 | toplama/çarpma 1.78 (a_giris 0.428 a_cikis 0.247 kapi 0.439 sinyal 0.383 mlp_cikis 0.240 dinlenme 0.015 qk 0.015 v 0.011) | açık %87 | 36s
+pen=0,esk=1.5                                | sapma 0.0657 | kayıp %  3.0 | toplama/çarpma 1.71 (a_giris 0.428 a_cikis 0.247 kapi 0.439 sinyal 0.352 mlp_cikis 0.198 dinlenme 0.015 qk 0.015 v 0.011) | açık %80 | 37s

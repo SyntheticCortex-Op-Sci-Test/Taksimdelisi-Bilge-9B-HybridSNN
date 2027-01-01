@@ -1,0 +1,15 @@
+en yakın arkadaşa yakınlık: ortalama 0.59 | en az bir arkadaşı olan nöron: >=0,85 %4, >=0,75 %12, >=0,60 %47, >=0,50 %74
+hazırlık 22s
+orijinal perplexity 38.00, serbest bilinen 70/91
+esik:0.5                   | açık nöron % 27.8 | kayıp %    944.6 (±32.6) | aynı token % 24 | bilinen cevap %  5.7 | 27s
+esik:0.75                  | açık nöron %  9.1 | kayıp %    845.7 (±30.3) | aynı token % 24 | bilinen cevap %  7.1 | 25s
+esik:0.85                  | açık nöron %  4.4 | kayıp %   4445.7 (±76.1) | aynı token % 11 | bilinen cevap %  0.0 | 23s
+halka:hepsi                | açık nöron %  4.6 | kayıp %   4266.1 (±67.2) | aynı token % 12 | bilinen cevap %  1.4 | 106s
+halka:hepsi@ayni           | açık nöron %  4.7 | kayıp %   3441.8 (±66.3) | aynı token % 11 | bilinen cevap %  1.4 | 111s
+halka:hepsi@rast           | açık nöron %  4.9 | kayıp %   6037.9 (±51.3) | aynı token %  8 | bilinen cevap %  0.0 | 100s
+halka:hepsi/0.5            | açık nöron %  5.2 | kayıp %  22930.5 (±90.7) | aynı token %  9 | bilinen cevap %  4.3 | 104s
+halka:hepsi@ayni/0.5       | açık nöron %  5.3 | kayıp %   2607.2 (±57.3) | aynı token % 14 | bilinen cevap %  0.0 | 130s
+halka:hepsi@rast/0.5       | açık nöron %  5.6 | kayıp %   5555.6 (±41.6) | aynı token %  8 | bilinen cevap %  0.0 | 107s
+halka:bagli/0.5            | açık nöron %  1.7 | kayıp %  39133.2 (±48.2) | aynı token %  3 | bilinen cevap %  0.0 | 166s
+halka:tek/0.5              | açık nöron %  0.1 | kayıp %2251641.3 (±40.8) | aynı token %  0 | bilinen cevap %  0.0 | 243s
+(kalan denemeler çökmüş ayarların türevi olduğu için durduruldu) BİTTİ

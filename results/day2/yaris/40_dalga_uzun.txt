@@ -1,0 +1,6 @@
+89293 token metin var
+metin 5: düz 8 bit perplexity 25.27, tam SNN 26.69 | kayıp %5.6 | aynı token %0 | ms/token 0 / 53 | toplama 102 | sonuna kadar dinlenen kelime %38 | susan başlık %1 | konuşan 120
+metin 6: düz 8 bit perplexity 25.72, tam SNN 26.15 | kayıp %1.7 | aynı token %0 | ms/token 0 / 45 | toplama 101 | sonuna kadar dinlenen kelime %37 | susan başlık %2 | konuşan 120
+metin 7: düz 8 bit perplexity 21.39, tam SNN 21.35 | kayıp %-0.2 | aynı token %0 | ms/token 0 / 46 | toplama 108 | sonuna kadar dinlenen kelime %42 | susan başlık %0 | konuşan 144
+metin 8: düz 8 bit perplexity 27.95, tam SNN 28.79 | kayıp %3.0 | aynı token %0 | ms/token 0 / 45 | toplama 108 | sonuna kadar dinlenen kelime %42 | susan başlık %0 | konuşan 143
+ORTALAMA kayıp %2.5 (±2.4)

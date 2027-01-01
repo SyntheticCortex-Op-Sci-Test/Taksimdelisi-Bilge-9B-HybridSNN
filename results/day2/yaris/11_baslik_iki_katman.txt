@@ -1,0 +1,16 @@
+kendi: 50s
+
+kendi metni: başlığın çıktısındaki hata, susmaya göre (0 = kusursuz, 1 = başlık hiç yok gibi)
+  kendi konum                                                  toplam  0.258 | ortanca başlık  0.691 | hatası %10'un altında olan başlık  15/448
+  kendi konum+onem+kopya                                       toplam  0.181 | ortanca başlık  0.395 | hatası %10'un altında olan başlık  23/448
+  kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik             toplam  0.171 | ortanca başlık  0.350 | hatası %10'un altında olan başlık  26/448
+  sus                                                          toplam  1.000 | ortanca başlık  1.000 | hatası %10'un altında olan başlık   0/448
+  yalnız başlangıç                                             toplam  2.829 | ortanca başlık  1.150 | hatası %10'un altında olan başlık   0/448
+
+gerçek metin: başlığın çıktısındaki hata, susmaya göre (0 = kusursuz, 1 = başlık hiç yok gibi)
+  kendi konum                                                  toplam  0.276 | ortanca başlık  0.801 | hatası %10'un altında olan başlık  13/448
+  kendi konum+onem+kopya                                       toplam  0.196 | ortanca başlık  0.431 | hatası %10'un altında olan başlık  16/448
+  kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik             toplam  0.185 | ortanca başlık  0.384 | hatası %10'un altında olan başlık  21/448
+  sus                                                          toplam  1.000 | ortanca başlık  1.000 | hatası %10'un altında olan başlık   0/448
+  yalnız başlangıç                                             toplam  2.847 | ortanca başlık  1.067 | hatası %10'un altında olan başlık   0/448
+BİTTİ 74s

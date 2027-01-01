@@ -1,0 +1,6 @@
+orijinal perplexity 39.16, serbest bilinen 70/91
+giris=enerji:8,qk=enerji:8,bas=0                               | kayıp %     5.6 (±4.7) | aynı token % 82 | bilinen cevap % 91.4 | V   0.0 | 24s
+silu=yaris2:8,dikkat=zaman2:8/7,giris=enerji:8,qk=enerji:16,bas=0 | kayıp %     2.8 (±1.3) | aynı token % 87 | bilinen cevap % 92.9 | V  54.8 | 31s
+silu=yaris2:8,dikkat=zaman2:8/7,giris=enerji:16,qk=enerji:16,bas=0 | kayıp %     3.2 (±1.1) | aynı token % 88 | bilinen cevap % 98.6 | V  54.7 | 33s
+silu=yaris2:4,dikkat=zaman2:4/5,giris=enerji:8,qk=enerji:16,bas=0 | kayıp %     6.8 (±4.2) | aynı token % 83 | bilinen cevap % 91.4 | V  26.5 | 34s
+BİTTİ

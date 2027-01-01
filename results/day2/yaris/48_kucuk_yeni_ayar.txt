@@ -1,0 +1,3 @@
+model hazır: 28 katman, 1024 boyut, 3072 nöron, torch.float32 | 0.2 dk
+düz 8 bit | perplexity kısa 31.74, uzun 26.64 | yeni sorular 216/271 (Türkçe 46/79) | eski sorular 58/120 (Türkçe 15/60) | 5.0 dk
+dalga | kısa metin kayıp %2.5 (±0.9, en kötü %6.9), aynı token %89 | uzun kayıp %1.0 (±1.1, en kötü %2.5), aynı token %90 | düz modelin bildiğini koruma: yeni 214/216, Türkçe 44/46; eski 56/58, Türkçe 13/15 | toplama/çarpma 1.71, çıktı 1.86, açık nöron %87 | 17.9 dk

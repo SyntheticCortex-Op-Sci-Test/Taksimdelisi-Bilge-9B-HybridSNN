@@ -1,0 +1,7 @@
+model hazır: 36 katman, 4096 boyut, 14336 nöron, torch.float16 | 0.1 dk
+ekran kartı belleği (GB): [9.1, 9.1]
+TurkishMMLU, düz 8 bit (yönergeli): 442/900 doğru | 4 dk, toplam 4.6 dk
+TurkishMMLU, dalga + uzak nöron kuralı (yönergeli): 423/900 doğru | 20 dk, toplam 25.0 dk
+TurkishMMLU, 1. gün hibrit (yönergeli): 437/900 doğru | 14 dk, toplam 39.2 dk
+TurkishMMLU, dalga (yönergeli): 425/900 doğru | 11 dk, toplam 49.9 dk
+BİTTİ 49.9 dk

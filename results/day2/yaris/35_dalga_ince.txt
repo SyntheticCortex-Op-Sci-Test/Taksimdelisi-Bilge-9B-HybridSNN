@@ -1,0 +1,7 @@
+düz 8 bit perplexity 27.79, 597 token
+carpma         | kayıp %    2.7 | sapma (KL) 0.0478 | aynı token %90 | çarpmalı SNN ile aynı %100 | başlık ve kelime başına toplama 267 | 40s
+faz:256:16     | kayıp %    2.3 | sapma (KL) 0.0754 | aynı token %87 | çarpmalı SNN ile aynı %88 | başlık ve kelime başına toplama 192 | 43s
+faz:512:16     | kayıp %    3.4 | sapma (KL) 0.0537 | aynı token %88 | çarpmalı SNN ile aynı %86 | başlık ve kelime başına toplama 192 | 42s
+faz:1024:32    | kayıp %    1.4 | sapma (KL) 0.0452 | aynı token %90 | çarpmalı SNN ile aynı %88 | başlık ve kelime başına toplama 192 | 43s
+faz:4096:64    | kayıp %    2.9 | sapma (KL) 0.0465 | aynı token %89 | çarpmalı SNN ile aynı %90 | başlık ve kelime başına toplama 192 | 44s
+rfaz:1024:32   | kayıp %1472729.2 | sapma (KL) 9.8349 | aynı token %1 | çarpmalı SNN ile aynı %1 | başlık ve kelime başına toplama 192 | 40s

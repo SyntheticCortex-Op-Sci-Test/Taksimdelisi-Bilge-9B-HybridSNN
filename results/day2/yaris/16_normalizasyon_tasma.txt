@@ -1,0 +1,8 @@
+orijinal perplexity 29.60, bilinen 0/0 | 17s
+  sabit:28  | 112 yerin  28'inde normalizasyon yok (giriş 18, MLP 0, Q 10, K 0; hiç hesapsız 28) | kayıp %     1.4 (±0.4) | aynı token % 91 | taşan kelime %0.39 | 7s
+  sabit:56  | 112 yerin  56'inde normalizasyon yok (giriş 25, MLP 6, Q 25, K 0; hiç hesapsız 56) | kayıp %    29.0 (±7.1) | aynı token % 80 | taşan kelime %0.55 | 7s
+  sabit:70  | 112 yerin  70'inde normalizasyon yok (giriş 27, MLP 17, Q 26, K 0; hiç hesapsız 70) | kayıp %   127.4 (±14.6) | aynı token % 64 | taşan kelime %1.55 | 7s
+  sabit:84  | 112 yerin  84'inde normalizasyon yok (giriş 28, MLP 26, Q 28, K 2; hiç hesapsız 84) | kayıp %47815896.7 (±165.5) | aynı token %  3 | taşan kelime %40.82 | 7s
+  iyi:56    | 112 yerin  56'inde normalizasyon yok (giriş 24, MLP 20, Q 12, K 0; hiç hesapsız 12) | kayıp %   116.2 (±6.3) | aynı token % 63 | taşan kelime %0.48 | 7s
+  iyi:70    | 112 yerin  70'inde normalizasyon yok (giriş 25, MLP 23, Q 22, K 0; hiç hesapsız 22) | kayıp %  5277.9 (±80.6) | aynı token % 37 | taşan kelime %3.59 | 7s
+  iyi:84    | 112 yerin  84'inde normalizasyon yok (giriş 28, MLP 27, Q 28, K 1; hiç hesapsız 30) | kayıp % 74893.9 (±454.7) | aynı token % 10 | taşan kelime %1.31 | 7s

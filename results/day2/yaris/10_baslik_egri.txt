@@ -1,0 +1,13 @@
+orijinal perplexity 29.60
+  sus | başlıkların %25'i                      | kayıp %     400.2 (±17.9) | aynı token % 37 | 7s
+  sus | başlıkların %50'i                      | kayıp %    6868.9 (±14.9) | aynı token % 11 | 7s
+  sus | başlıkların %75'i                      | kayıp %  345467.4 (±22.2) | aynı token %  1 | 7s
+  kendi konum | başlıkların %25'i              | kayıp %      25.5 (±13.5) | aynı token % 73 | 9s
+  kendi konum | başlıkların %50'i              | kayıp %     164.9 (±35.3) | aynı token % 49 | 9s
+  kendi konum | başlıkların %75'i              | kayıp %     288.0 (±20.0) | aynı token % 37 | 9s
+  kendi konum+onem+kimlik+yakin | başlıkların %25'i | kayıp %      42.3 (±19.6) | aynı token % 69 | 10s
+  kendi konum+onem+kimlik+yakin | başlıkların %50'i | kayıp %     103.8 (±16.7) | aynı token % 54 | 10s
+  kendi konum+onem+kimlik+yakin | başlıkların %75'i | kayıp %     500.2 (±31.4) | aynı token % 30 | 10s
+  kendi konum+onem+kimlik+yakin+kopya | başlıkların %25'i | kayıp %      21.6 (±7.3) | aynı token % 76 | 10s
+  kendi konum+onem+kimlik+yakin+kopya | başlıkların %50'i | kayıp %      37.7 (±2.5) | aynı token % 70 | 10s
+  kendi konum+onem+kimlik+yakin+kopya | başlıkların %75'i | kayıp %     192.9 (±8.8) | aynı token % 45 | 11s

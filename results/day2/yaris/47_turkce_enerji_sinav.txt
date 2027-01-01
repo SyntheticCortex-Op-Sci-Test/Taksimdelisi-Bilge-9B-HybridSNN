@@ -1,0 +1,6 @@
+== pen=0
+snn                                | Türkçe 42/47 (%89.4) | İngilizce ve işlem 169/170 (%99.4) | 87s
+== pen=0.25
+snn                                | Türkçe 38/47 (%80.9) | İngilizce ve işlem 169/170 (%99.4) | 80s
+== pen=0.5
+snn                                | Türkçe 40/47 (%85.1) | İngilizce ve işlem 170/170 (%100.0) | 78s

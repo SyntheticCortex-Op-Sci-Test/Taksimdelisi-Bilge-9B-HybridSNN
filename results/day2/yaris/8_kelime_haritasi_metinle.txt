@@ -1,0 +1,10 @@
+orijinal perplexity 26.86 | 6s
+
+metin tokenlardan çıkarılan harita, bütün katmanlarda Q ve K yok (32s)
+  konum                                        | kayıp %    5295.8 (±61.2) | aynı token % 13 | 8s
+  konum+onem                                   | kayıp %   11988.2 (±479.3) | aynı token % 14 | 9s
+  konum+onem+kimlik+yakin                      | kayıp %   25254.5 (±152.6) | aynı token % 11 | 9s
+  konum+onem+kimlik+yakin+mercek               | kayıp %     908.7 (±68.1) | aynı token % 29 | 11s
+  karşılaştırma: Q ve K 64 koordinattan        | kayıp %     280.2 (±68.6) | aynı token % 47 | 5s
+  karşılaştırma: Q ve K 256 koordinattan       | kayıp %      89.3 (±37.0) | aynı token % 61 | 5s
+BİTTİ 86s

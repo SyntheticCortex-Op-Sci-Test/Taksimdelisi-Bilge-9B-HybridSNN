@@ -1,0 +1,47 @@
+{
+ "kendi konum|0.1": {
+  "kayip": 10.667286297822653,
+  "hata": 9.353249893466446,
+  "uyum": 83.26848149299622
+ },
+ "kendi konum|0.25": {
+  "kayip": 33.2020947423348,
+  "hata": 9.72739657939259,
+  "uyum": 69.90920702616373
+ },
+ "kendi konum|0.5": {
+  "kayip": 162.01279679603653,
+  "hata": 30.305130501580827,
+  "uyum": 50.19455154736837
+ },
+ "kendi konum+onem+kopya|0.1": {
+  "kayip": 5.643304719353592,
+  "hata": 1.129125811361509,
+  "uyum": 87.54863739013672
+ },
+ "kendi konum+onem+kopya|0.25": {
+  "kayip": 27.03268929608096,
+  "hata": 8.911178446061207,
+  "uyum": 76.39429171880087
+ },
+ "kendi konum+onem+kopya|0.5": {
+  "kayip": 76.16063033200686,
+  "hata": 12.118818261726908,
+  "uyum": 61.8677020072937
+ },
+ "kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik|0.1": {
+  "kayip": 7.690732130228528,
+  "hata": 2.4316089007834125,
+  "uyum": 88.7159526348114
+ },
+ "kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik|0.25": {
+  "kayip": 28.67550630280742,
+  "hata": 6.109092979960997,
+  "uyum": 75.35667816797891
+ },
+ "kendi konum+onem+kimlik+yakin+kopya+kopya2+kayik|0.5": {
+  "kayip": 77.3414513919813,
+  "hata": 17.052491883102103,
+  "uyum": 62.90531555811564
+ }
+}

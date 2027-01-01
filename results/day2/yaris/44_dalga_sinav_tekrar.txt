@@ -1,0 +1,8 @@
+duz                                | Türkçe 47/47 (%100.0) | İngilizce ve işlem 170/170 (%100.0) | 51s
+snn                                | Türkçe 42/47 (%89.4) | İngilizce ve işlem 170/170 (%100.0) | 71s | öndelikteki oynama (düz 8 bite göre, puan) 0.74, ortalama kayma -0.26
+düz 8 bitte doğru cevabın öndeliği (ortanca puan farkı): Türkçe 1.22, diğerleri 3.70
+  kaçan [dil tr] 'İtalya - dili:' doğru 'İtalyanca', SNN ' Italian' | öndelik düz +1.20, SNN -3.30
+  kaçan [dil tr] 'Rusya - dili:' doğru 'Rusça', SNN ' Рус' | öndelik düz +1.33, SNN -0.11
+  kaçan [dil tr] 'Yunanistan - dili:' doğru 'Yunanca', SNN ' Y' | öndelik düz +0.24, SNN -0.23
+  kaçan [kıta tr] 'Vietnam - kıtası:' doğru 'Asya', SNN ' Af' | öndelik düz +0.61, SNN -0.02
+  kaçan [tür tr] 'kedi - türü:' doğru 'hayvan', SNN ' k' | öndelik düz +0.32, SNN -0.63

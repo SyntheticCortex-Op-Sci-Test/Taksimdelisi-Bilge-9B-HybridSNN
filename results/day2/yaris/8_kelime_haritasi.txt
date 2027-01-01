@@ -1,0 +1,230 @@
+orijinal perplexity 26.86 | 6s
+
+rastgele tokenlardan çıkarılan harita, bütün katmanlarda Q ve K yok (29s)
+  konum                                        | kayıp %    3936.4 (±31.7) | aynı token % 14 | 8s
+  konum+onem                                   | kayıp %    1692.6 (±17.5) | aynı token % 17 | 8s
+  konum+onem+kimlik+yakin                      | kayıp %    5500.6 (±101.4) | aynı token % 13 | 8s
+
+
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+
+Intel oneMKL ERROR: Parameter 6 was incorrect on entry to DLASWP.
+Traceback (most recent call last):
+  File "src/kelime.py", line 90, in <module>
+    for gr in (["konum"], ["konum", "onem"], ["konum", "onem", "kimlik", "yakin"], ["konum", "onem", "kimlik", "yakin", "mercek"]): t = time.time(); m.harita = m.coz(gr); C[ky, "+".join(gr)] = yaz("+".join(gr), *metin(m, T[:a.test]), k0, z0, t)
+                                                                                                                                                                ^^^^^^^^^
+  File "src/kelime.py", line 66, in coz
+    G = self.G[l][:, f][:, :, f].double(); d = G.diagonal(dim1=1, dim2=2).clamp(min=1e-6).sqrt(); g = G / d[:, :, None] / d[:, None] + 1e-3 * torch.eye(len(f), dtype=torch.float64); b = (torch.linalg.solve(g, (self.B_[l][:, f].double() / d)[..., None])[..., 0] / d).float().T
+                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Pivots given to lu_solve must all be greater or equal to 1. Did you properly pass the result of lu_factor?

@@ -2,6 +2,8 @@
 
 **Baran Akyol** · 31 Aralık 2026
 
+> **Düzeltme (1 Ocak 2027).** Bu rapordaki TurkishMMLU sayıları (orijinal 419, 8 bit 406, SNN 409, attention kuralıyla 391) gerçekte olduğundan düşük: puanlar 16 bite yuvarlandığı için 900 sorunun yaklaşık 430’unda en üstteki şıklar eşit çıkmış ve öndeki harf seçilmişti. 32 bit puanlarla 8 bit model 448, hibrit 439 doğru yapıyor (yönergeli yazımda 442 ve 437); orijinal yeniden ölçülmedi. Bütün düzeltmeler: [2. gün raporu](RAPOR_GUN2_TR.md#1-gün-raporunu-okumadan-önce-düzeltmeler-ve-eklenen-testler). Aşağıdaki metin yayımlandığı hâliyle duruyor.
+
 ## En önemli sonuçlar
 
 TÜBİTAK BİLGEM’in 9 milyar parametreli dil modeli [Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base), yeniden eğitilmeden hibrit bir SNN’ye çevrildi ve sorulan bilgileri neredeyse eksiksiz korudu. SNN (spiking neural network, darbeli sinir ağı), bilgiyi tek seferde sayılarla değil, zamana yayılmış +1 ve −1 darbelerle taşıyan ağdır.

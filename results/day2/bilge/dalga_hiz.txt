@@ -1,0 +1,13 @@
+W0101 07:59:48.349000 111 torch/_inductor/utils.py:1731] [2/0] Not enough SMs to use max_autotune_gemm mode
+W0101 07:59:50.384000 111 torch/_inductor/utils.py:1731] [2/1] Not enough SMs to use max_autotune_gemm mode
+düz 8 bit doğruluk: topluca kayıp 2.081, kelime kelime 2.079, aynı token %95, KL 8.4e-04 | derleme dahil 18s
+dalga doğruluk: topluca kayıp 2.134, kelime kelime 2.108, aynı token %92, KL 1.1e-02 | derleme dahil 13s
+düz 8 bit "Türkiye'nin başkenti" -> " Ankara'da, 1.5 milyon nüfuslu bir şehirde, 1.5 milyon kişi yaşıyor. Bu, 1.5 milyon kişinin, 1."
+dalga "Türkiye'nin başkenti" -> " Ankara'da bulunan ve 2011 yılında hizmete açılan Ankara Büyükşehir Belediyesi Batıkent Spor Salonu, modern spor tesislerinin önemli bir örneğini oluşturmaktadır. Bu yapı, sadece bir"
+düz 8 bit 'Bugün hava çok güzel, bu yüzden' -> ' dışarı çıkıp biraz temiz hava almaya karar verdim. Bir göl buldum ve suda biraz vakit geçirmeye karar verdim. Suyun içine girdim ve biraz rahatladım. Bir süre sonra,'
+dalga 'Bugün hava çok güzel, bu yüzden' -> ' öğrencilerim için eğlenceli bir etkinlik hazırladım. Bu etkinlik, öğrencilerin kelime dağarcığını geliştirmelerine yardımcı olacak. Öğrenciler, kelimeleri doğru tanımlarıyla eşleştirecekler. Etkinlikte toplam '
+düz 8 bit 'Kanuni Sultan Süleyman' -> "'ın 1520'de Rodos'u fethetmesi, Osmanlı İmparatorluğu'nun Akdeniz'deki hakimiyetini pekiştirdi. Bu fetih, Osmanlı'nın Doğu Akdeniz'deki deniz gücünü nasıl şekillendirdi"
+dalga 'Kanuni Sultan Süleyman' -> "'ın oğlu Şehzade Mustafa'nın idam edilmesinin arkasındaki sebepler nelerdi, bu konuda farklı görüşler var mı?\nKanuni Sultan Süleyman'ın oğlu Şehzade Mustafa'nın idamı, Osmanlı"
+düz 8 bit 'The capital of Turkey is' -> ' \nA. Istanbul\nB. Ankara\nC. Izmir\nD. Bursa\n\nAnswer: B\n\nThe capital of'
+dalga 'The capital of Turkey is' -> ' \nA. Istanbul \nB. Ankara \nC. Izmir \nD. Bursa \n\nAnswer: B\n\nThe capital of Turkey is'
+HIZ (ortanca, 12 ölçüm): düz 8 bit 74.5 ms/token | dalga 82.8 ms/token | oran 1.11

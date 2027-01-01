@@ -1,0 +1,18 @@
+hazırlık 63s
+
+kendi metni (2 parça), halka kuralı dinleyenlerin %1'inde odağı değiştirdi
+  konum+onem                 toplam hata 0.2508 | ortanca başlık 0.652 | düz yakına göre -0.1583 (±0.1931) | rastgele yola göre -0.0587 (±0.2296) | rastgele halkaya göre -0.1212 (±0.2745)
+  konum+onem+yakin           toplam hata 0.2658 | ortanca başlık 0.622 | düz yakına göre +0.0000 (±0.0000) | rastgele yola göre +0.0997 (±0.1268) | rastgele halkaya göre +0.0371 (±0.1510)
+  konum+onem+yakin+yol       toplam hata 0.2722 | ortanca başlık 0.624 | düz yakına göre -0.0373 (±0.1510) | rastgele yola göre +0.0624 (±0.0498) | rastgele halkaya göre -0.0002 (±0.0002)
+  konum+onem+yakin+ryol      toplam hata 0.2633 | ortanca başlık 0.602 | düz yakına göre -0.0997 (±0.1268) | rastgele yola göre +0.0000 (±0.0000) | rastgele halkaya göre -0.0625 (±0.0499)
+  yol + halka                toplam hata 0.2722 | ortanca başlık 0.624 | düz yakına göre -0.0373 (±0.1510) | rastgele yola göre +0.0624 (±0.0498) | rastgele halkaya göre -0.0002 (±0.0002)
+  yol + rhalka               toplam hata 0.2722 | ortanca başlık 0.624 | düz yakına göre -0.0371 (±0.1510) | rastgele yola göre +0.0625 (±0.0499) | rastgele halkaya göre +0.0000 (±0.0000)
+
+gerçek metin (4 parça), halka kuralı dinleyenlerin %0'inde odağı değiştirdi
+  konum+onem                 toplam hata 0.2846 | ortanca başlık 0.693 | düz yakına göre -0.7168 (±0.3194) | rastgele yola göre -0.4216 (±0.3413) | rastgele halkaya göre -0.6389 (±0.4069)
+  konum+onem+yakin           toplam hata 0.3275 | ortanca başlık 0.833 | düz yakına göre +0.0000 (±0.0000) | rastgele yola göre +0.2953 (±0.2041) | rastgele halkaya göre +0.0780 (±0.2016)
+  konum+onem+yakin+yol       toplam hata 0.3354 | ortanca başlık 0.840 | düz yakına göre -0.0783 (±0.2017) | rastgele yola göre +0.2170 (±0.0991) | rastgele halkaya göre -0.0003 (±0.0002)
+  konum+onem+yakin+ryol      toplam hata 0.3155 | ortanca başlık 0.786 | düz yakına göre -0.2953 (±0.2041) | rastgele yola göre +0.0000 (±0.0000) | rastgele halkaya göre -0.2173 (±0.0991)
+  yol + halka                toplam hata 0.3354 | ortanca başlık 0.840 | düz yakına göre -0.0783 (±0.2017) | rastgele yola göre +0.2170 (±0.0991) | rastgele halkaya göre -0.0003 (±0.0002)
+  yol + rhalka               toplam hata 0.3354 | ortanca başlık 0.840 | düz yakına göre -0.0780 (±0.2016) | rastgele yola göre +0.2173 (±0.0991) | rastgele halkaya göre +0.0000 (±0.0000)
+BİTTİ 125s
