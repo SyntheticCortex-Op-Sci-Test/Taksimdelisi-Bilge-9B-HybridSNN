@@ -93,7 +93,7 @@ Düzeyler, etkinin büyüklüğüne ve kanıtına göre bizim değerlendirmemizd
 | Eğitim ve metin gerekmiyor | Hazırlıkta rastgele tokenlar; 2. günün küçük model ayarında ayrıca modelin kendi yazdığı metin | yöntem | ＝ |
 | Bilgi darbenin zamanında taşınıyor | Darbelerin zamanı karışınca model çöküyor (küçük: kayıp 2,35’ten 16,5’e; 1. gün Bilge’de uyum %86’dan %9’a) | ölçüldü | ＝ |
 | Darbe döngüsü kanıtlandı | Adım adım çalışan döngü ile formül arasında puan farkı 0 (küçük, 88 token) | ölçüldü | ▲ bütün parçalar dahil |
-| Model küçük | 18,1 GB’tan 10,8 GB’a; kelime tablosu ve çıktı da 8 bite indiği için yaklaşık 9,7 GB beklenir | ilki ölçüldü, ikincisi hesap | ▲ |
+| Model küçük | 18,1 GB’tan 9,7 GB’a (1. günde 10,8 GB); kelime tablosu ve çıktı da 8 bite indi | ölçüldü | ▲ |
 
 ### Orta
 
@@ -199,6 +199,19 @@ Parantez içindeki ± değerleri ortalamanın iki standart hatasıdır.
 | **Tam SNN, 2. gün** | **82,8 ms** | **1,11 kat** |
 
 İki T4 ekran kartı, 12 ölçümün ortancası, aynı kod düzeni; erken durma kapalı, çünkü ekran kartında iş azaltmıyor. 1. günde yayımlanan paket hızlı ayarında token başına yaklaşık 600 ms istiyordu; farkın çoğu yeni yazılan koddan geliyor.
+
+### İndirilebilir paket
+
+Tam SNN, [SClabs-Bilge.FullSNN](https://huggingface.co/ScortexLabs/SClabs-Bilge.FullSNN) adıyla Hugging Face’te. Yukarıdaki tablolar araştırma koduyla ölçüldü; aynı soruları ve metinleri indirilen paketin kendisiyle de tekrarladık:
+
+| Paket, 9,7 GB | Varsayılan | Erken durma kapalı | Hızlı mod |
+| --- | --- | --- | --- |
+| Korunan cevap, 385 soru | 382 | 383 | 383 |
+| Türkçe olanlar, 135 | 133 | 135 | 135 |
+| Kayıp, kısa / uzun metin | %3,2 / %3,2 | %3,1 / %2,5 | %2,6 / %2,5 |
+| Token başına süre | 1,02 s | 0,80 s | 0,22 s |
+
+Küçük farklar, tam eşikte kalan değerlerin öbür yana yuvarlanmasından gelir. TurkishMMLU paketle tekrarlanmadı. Hızlı mod yaklaşık 19 GB ekran kartı belleği ister.
 
 ## Küçük modelden Bilge’ye
 
@@ -512,7 +525,7 @@ Bizim değerlendirmemizle bu sürüm, 1. günkü hibritten daha yüksek bir ara�
 - Ayarlar küçük modelde elle arandı; daha iyi bir denge bulunabilir.
 - Çalışma henüz bağımsız hakem değerlendirmesinden geçmedi.
 
-**Sırada:** Bilge için 8 bit çıktı katmanlı yeni paket, erken durmanın uzun metindeki kaybını azaltmak, LAS veya CSND ile karşılaştırma, çip üreticileriyle deneme.
+**Sırada:** erken durmanın uzun metindeki kaybını azaltmak, LAS veya CSND ile karşılaştırma, çip üreticileriyle deneme.
 
 ## Tekrar üretme
 

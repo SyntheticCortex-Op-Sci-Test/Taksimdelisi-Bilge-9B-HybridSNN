@@ -1,0 +1,2 @@
+paket yazıldı: 3 dosya, 9.68 GB (hibrit 10.79 GB), 34s
+üretildi 0.9 dk

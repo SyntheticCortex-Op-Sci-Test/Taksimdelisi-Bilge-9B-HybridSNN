@@ -89,7 +89,7 @@ The levels are our own judgement, based on the size of the effect and the eviden
 | No training and no text needed | Setup uses random tokens; for the day 2 settings of the small model, also text written by the model itself | method | ＝ |
 | Information is carried in spike timing | With spike timing shuffled the model collapses (small: loss 2.35 → 16.5; day 1 on Bilge: agreement 86% → 9%) | measured | ＝ |
 | The spike loop is verified | Score difference 0 between the step-by-step loop and the formula (small, 88 tokens) | measured | ▲ now covers every part |
-| Small model size | 18.1 GB → 10.8 GB; about 9.7 GB expected now that the word table and output are 8-bit too | first measured, second calculated | ▲ |
+| Small model size | 18.1 GB → 9.7 GB (10.8 GB on day 1); the word table and output are 8-bit now too | measured | ▲ |
 
 ### Medium
 
@@ -184,6 +184,19 @@ With the output layer included, the energy is about 0.42 of the 8-bit transforme
 | **Full SNN, day 2** | **82.8 ms** | **1.11 times** |
 
 Two T4 GPUs, median of 12 measurements, same code layout; early stopping is off because it does not reduce work on a GPU. The package published on day 1 needed about 600 ms per token in its fast mode; most of the difference comes from newly written code.
+
+### The downloadable package
+
+The full SNN is on Hugging Face as [SClabs-Bilge.FullSNN](https://huggingface.co/ScortexLabs/SClabs-Bilge.FullSNN). The tables above were measured with the research code; we repeated the same questions and texts with the downloaded package itself:
+
+| Package, 9.7 GB | Default | Early stopping off | Fast mode |
+| --- | --- | --- | --- |
+| Answers kept, 385 questions | 382 | 383 | 383 |
+| The Turkish ones, 135 | 133 | 135 | 135 |
+| Loss, short / long texts | 3.2% / 3.2% | 3.1% / 2.5% | 2.6% / 2.5% |
+| Time per token | 1.02 s | 0.80 s | 0.22 s |
+
+Small differences come from values that lie right on a threshold and are rounded to the other side. TurkishMMLU was not repeated with the package. The fast mode needs about 19 GB of GPU memory.
 
 ## From the small model to Bilge
 
@@ -497,7 +510,7 @@ The closest example on a chip so far is a 1.3-billion-parameter language model w
 - Settings were searched by hand on the small model; a better balance may exist.
 - The work has not been independently peer reviewed yet.
 
-**Next:** a new Bilge package with 8-bit output layer, less loss from early stopping on long texts, a comparison with LAS or CSND, and tests with chip makers.
+**Next:** less loss from early stopping on long texts, a comparison with LAS or CSND, and tests with chip makers.
 
 ## Reproducing the results
 

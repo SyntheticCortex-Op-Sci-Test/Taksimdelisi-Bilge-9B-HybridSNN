@@ -29,7 +29,7 @@ This is TÜBİTAK BİLGEM's [Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bil
 
 Nothing was retrained. The knowledge is Bilge's; what changed is how it is computed.
 
-> **New, 1 January 2027: day 2, a full SNN.** The model on this page is day 1, the hybrid. On day 2 the remaining classic parts (Q·K, softmax, normalization, gate, word table and output layer) moved to spikes too. Read the [two-day report](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Day_Report_EN_Baran-Akyol.pdf) ([Türkçe](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Gun_Rapor_TR_Baran-Akyol.pdf)). Its downloadable package is in preparation.
+> **New, 1 January 2027: day 2, a full SNN.** The model on this page is day 1, the hybrid. On day 2 the remaining classic parts (Q·K, softmax, normalization, gate, word table and output layer) moved to spikes too. Read the [two-day report](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Day_Report_EN_Baran-Akyol.pdf) ([Türkçe](https://github.com/SyntheticCortex-Op-Sci-Test/Taksimdelisi-Bilge-9B-HybridSNN/blob/main/reports/Bilge-9B-SNN_2-Gun_Rapor_TR_Baran-Akyol.pdf)). **Download it here: [SClabs-Bilge.FullSNN](https://huggingface.co/ScortexLabs/SClabs-Bilge.FullSNN).**
 
 ![Original Bilge compared with the SNN](assets/comparison.png)
 

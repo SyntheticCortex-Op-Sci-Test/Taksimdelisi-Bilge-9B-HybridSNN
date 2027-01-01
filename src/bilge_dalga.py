@@ -39,7 +39,7 @@ class BilgeDalga:
         h = self.E[torch.tensor([c["bos_token_id"]], device=self.E.device)].float(); K0, V0 = [], []
         for l, K in enumerate(self.K):                                                   # başlangıç tokenı bir kez, darbesiz
             h = h.to(self.cih[l]); x = self.rms(h, K["ga"]); q, k, v = (self.lin(K["W" + z], x).view(-1, self.hd) for z in "qkv"); k = self.rms(k, K["gk"]); K0.append(k); V0.append(v); h = h + self.lin(K["Wo"], v.repeat_interleave(self.qh // self.kh, 0).reshape(1, -1), 64.0); x = self.rms(h, K["gm"]); h = h + self.lin(K["Wd"], F.silu(self.lin(K["Wg"], x)) * self.lin(K["Wu"], x), 64.0)
-        self.K0, self.V0 = K0, V0
+        self.K0, self.V0, self.h0 = K0, V0, h
         for _ in range(4): self.ileri(torch.randint(0, ust, (255,), generator=g), duz=True, son=[0])
         self.std = [torch.cat(self.al[l]).std(0) for l in range(self.L)]; x = torch.cat(self.al["son"]); self.cb = (sum(e.float().pow(2).sum(0) for e in self.Lh.split(16384))).sqrt(); self.cen = (x * self.cb).pow(2).sum(1).median(); self.al = None
     @staticmethod

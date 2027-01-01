@@ -1,0 +1,23 @@
+transformers 5.20.2 | torch 2.11.0+cu130
+[transformers] The tokenizer you are loading from '/kaggle/working/model' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+açıldı 0.3 dk | bellek GB [4.8, 4.8] | tipler {'torch.int8': 254, 'torch.float32': 1085}
+1) araştırma kodu - paket
+2) yazma hızı
+  açık ağırlık, bellek GB [8.5, 10.9]
+  açık ağırlık                                 aynı token %95, KL 1.1e-02, ortalama fark 3.029
+    "Türkiye'nin başkenti" -> " Ankara'da bulunan ve"
+    'Bugün hava çok güzel, bu yüzden' -> ' öğrenciler dışarı çıkıp oyun'
+    'The capital of Turkey is' -> ' \nA. Istanbul'
+  ısınma: 236 ms/token
+    "Türkiye'nin başkenti" -> " Ankara'da bulunan ve 2011 yılında hizmete açılan Ankara Büyükşehir Belediyesi Gençlik Parkı, şehrin önemli rekreasyon alanlarından biridir. Bu park, sadece bir yeşil alan olmanın ötesinde,"
+    'Bugün hava çok güzel, bu yüzden' -> ' öğrenciler dışarı çıkıp oyun oynadılar. Öğrenciler, "The Mitten" adlı kitabı okuyarak ve hikayeyi canlandırarak keyifli vakit geçirdiler. Ayrıca, "The Mitten" hikay'
+    'The capital of Turkey is' -> ' \nA. Istanbul\nB. Ankara\nC. Izmir\nD. Bursa\n\nAnswer: B\n\nThe capital of Greece is \nA. Istanbul\nB'
+  unpack, erken durma kapalı: 225 ms/token
+    "Türkiye'nin başkenti" -> " Ankara'da bulunan ve 2011 yılında hizmete açılan Ankara Büyükşehir Belediyesi Batıkent Spor Salonu, modern spor tesislerinin önemli bir örneğini oluşturmaktadır. Bu yapı, sadece bir"
+    'Bugün hava çok güzel, bu yüzden' -> ' dışarı çıkıp biraz temiz hava almaya karar verdim. Bir göl buldum ve suda biraz vakit geçirmeye karar verdim. Suyun içinde biraz zaman geçirdikten sonra, suda gaz çıkardığımı fark'
+    'The capital of Turkey is' -> ' \nA. Istanbul\nB. Ankara\nC. Izmir\nD. Bursa\n\nAnswer: B\n\nThe capital of Greece is \nA. Istanbul\nB'
+  unpack, erken durma açık: 341 ms/token
+3) sınav: 1.3 dk
+  dalga: kayıp kısa %2.6 (araştırma %3.2), uzun %2.5 (%2.1) | yeni korunan 266/268 (araştırma 267/268), Türkçe 76/76 (76/76) | eski korunan 117/117 (araştırma 117/117), Türkçe 59/59 (59/59) | 3.0 dk
+
+SONUÇ: PAKET TAMAM | 3.0 dk

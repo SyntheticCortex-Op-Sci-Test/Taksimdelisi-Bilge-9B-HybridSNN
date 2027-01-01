@@ -6,8 +6,8 @@ Made by **Baran Akyol** · Built with Bilge — https://bilge.gov.tr/license
 
 [Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base) is a 9-billion-parameter Turkish/English language model by TÜBİTAK BİLGEM. This repository holds the code that moves its weights into an SNN, the tests, all results, and the full reports.
 
-- **Day 1 (31 December 2026): a hybrid SNN.** The weights are read by spikes; attention scores, softmax, normalization, the gate and the output layer stayed classic. This is the model you can download today.
-- **Day 2 (1 January 2027): a full SNN.** Every part that had stayed classic now works with spikes. While the model runs, two changing signals are never multiplied. The downloadable package for this version is in preparation.
+- **Day 1 (31 December 2026): a hybrid SNN.** The weights are read by spikes; attention scores, softmax, normalization, the gate and the output layer stayed classic. [Download](https://huggingface.co/ScortexLabs/Taksimdelisi-Bilge-9B-HybridSNN) (10.8 GB).
+- **Day 2 (1 January 2027): a full SNN.** Every part that had stayed classic now works with spikes. While the model runs, two changing signals are never multiplied. [Download: SClabs-Bilge.FullSNN](https://huggingface.co/ScortexLabs/SClabs-Bilge.FullSNN) (9.7 GB).
 
 📄 **Two-day report:** [English (PDF)](reports/Bilge-9B-SNN_2-Day_Report_EN_Baran-Akyol.pdf) · [Türkçe (PDF)](reports/Bilge-9B-SNN_2-Gun_Rapor_TR_Baran-Akyol.pdf) · [English (Markdown)](reports/REPORT_DAY2_EN.md) · [Türkçe (Markdown)](reports/RAPOR_GUN2_TR.md)
 
@@ -36,6 +36,8 @@ Made by **Baran Akyol** · Built with Bilge — https://bilge.gov.tr/license
 | [TurkishMMLU](https://arxiv.org/abs/2407.12402), 900 hard questions, without / with instruction | 448 / 442 | 439 / 437 | **448 / 423** |
 | Arithmetic energy, layers (calculated) | 100 | 40 | **40** |
 | Parameters read by spikes | – | 87% | **100%** |
+
+**Use it.** The [model page](https://huggingface.co/ScortexLabs/SClabs-Bilge.FullSNN) has the code. We repeated the questions and texts with the downloaded package itself: it keeps 382 of 385 answers by default and 383 in the fast mode, which writes one token in 0.22 seconds on two T4 GPUs.
 
 **Read these with care**
 
@@ -93,7 +95,7 @@ The knowledge is Bilge's and is not retrained. What changes is how it is compute
 
 **Good to know:** the day 1 network is a hybrid. Softmax, normalization, the gate and the output layer still work the classic way. The energy figures are calculated, not measured on a chip, and on an ordinary computer the SNN is slightly slower than the plain 8-bit model.
 
-## Use the model
+## Use the day 1 model
 
 Download it from Hugging Face: **[ScortexLabs/Taksimdelisi-Bilge-9B-HybridSNN](https://huggingface.co/ScortexLabs/Taksimdelisi-Bilge-9B-HybridSNN)** (10.8 GB).
 
@@ -145,7 +147,8 @@ Or run the ready notebooks on Kaggle (GPU T4 x2): see [`notebooks/`](notebooks).
 | Folder | Contents |
 | --- | --- |
 | [`src/`](src) | The SNNs of both days and all experiments |
-| [`package/`](package) | Converter, checker and the `transformers` model code |
+| [`package/`](package) | Day 1: converter, checker and the `transformers` model code |
+| [`package_full_snn/`](package_full_snn) | Day 2: converter (starts from the published 8-bit hybrid), checker and the `transformers` model code |
 | [`notebooks/`](notebooks) | Kaggle notebooks: convert + test + upload, benchmark, small CPU trial |
 | [`results/`](results) | Raw outputs of every test; day 2 is in [`results/day2/`](results/day2), with the source of every number in [`KANITLAR.md`](results/day2/KANITLAR.md) (Turkish) |
 | [`reports/`](reports) | Two-day report and day 1 report in English and Turkish (PDF and Markdown), charts |

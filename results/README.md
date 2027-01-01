@@ -46,6 +46,7 @@ Every file is the direct output of a test. The printed text is in Turkish.
 | `KANITLAR.md` | Every number of the two-day report, with its source and its limits (Turkish) |
 | `LAB_LOG_TR.md` | Lab log of day 2, including failed ideas (Turkish) |
 | `bilge/` | Bilge-9B: final exam (`son_sinav`), with the instruction prompt (`son_sinav_yonergeli`), added tests (`elestiri_testi`), speed (`dalga_hiz`), first exam with 16-bit scores (`dalga_sinav`), day 1 exam with ties shared (`esitlik_payi`) |
+| `bilge/paket/` | The downloadable full SNN package: conversion, comparison with the research code, exam, speed |
 | `yaris/` | Qwen3-0.6B: all 50 tests in the order they were run |
 
 **Note on `9_turkishmmlu_900.txt`:** its scores were rounded to 16 bits and many options came out equal. The corrected numbers are in `day2/bilge/`.

@@ -1,0 +1,27 @@
+transformers 5.20.2 | torch 2.11.0+cu130
+[transformers] The tokenizer you are loading from '/kaggle/working/model' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+açıldı 1.0 dk | bellek GB [4.8, 4.8] | tipler {'torch.int8': 254, 'torch.float32': 1085}
+1) araştırma kodu - paket
+  cümle 0, erken durma acik                    aynı token %95, KL 2.1e-02, ortalama fark 1.116
+  cümle 1, erken durma acik                    aynı token %95, KL 1.7e-02, ortalama fark 0.774
+  cümle 0, erken durma kapali                  aynı token %95, KL 1.3e-02, ortalama fark 7.202
+  cümle 1, erken durma kapali                  aynı token %95, KL 8.0e-03, ortalama fark 0.347
+  gerçek darbe döngüsüyle okuma                aynı token %95, KL 7.8e-03, ortalama fark 2.940
+  tek tek, bellekli                            aynı token %95, KL 5.5e-03, ortalama fark 0.926
+  dolgulu toplu                                aynı token %95, KL 9.0e-03, ortalama fark 1.785
+2) yazma hızı
+    "Türkiye'nin başkenti" -> " Ankara'da bulunan ve 2011 yılında hizmete açılan Ankara Atatürk Kültür Merkezi, modern"
+    'Bugün hava çok güzel, bu yüzden' -> ' dışarı çıkıp biraz temiz hava almaya karar verdim. Parkta yürürken, bir ağacın altında oturan'
+    'The capital of Turkey is' -> ' \nA. Istanbul\nB. Ankara\nC. Izmir\nD. Bursa'
+  paket, erken durma açık: 1018 ms/token
+    "Türkiye'nin başkenti" -> " Ankara'da bulunan ve 2011 yılında hizmete açılan Ankara Büyükşehir Belediyesi Batıkent"
+    'Bugün hava çok güzel, bu yüzden' -> ' dışarı çıkıp biraz temiz hava almaya karar verdim. Bir nehir kenarında yürürken, suda yüzen'
+    'The capital of Turkey is' -> ' \nA. Istanbul\nB. Ankara\nC. Izmir\nD. Bursa'
+  paket, erken durma kapalı: 804 ms/token
+  kendi ayarlarıyla -> [' yeni bir oyun oynamaya karar verdik. Bu oyunda her oyuncu iki zar atar ve ardından sayıları çarpar.\n\na) Oyunun olası sonuçlarını gösteren aşağıdaki tabloyu doldurun.\nb)\nc)\n\nd\ne\n\nf \ng', ' arkadaşlarımla futbol oynamak için parka gittik. Hava sıcak olduğu ve güneşli bir gün beklediğimizden yanımıza su şişeleri aldık.\n\nHarika! Futbol oynamanın yanı sıra yanınızda suyunuzu da götürmüşsünüz; hem serin kalmak hemde de']
+  darbe kaydı: {'attention_in': 1.51, 'attention_out': 1.83, 'words_read_to_the_end': 0.97, 'open_neurons': 0.8, 'mlp_in': 2.12, 'mlp_out': 0.82} {'spikes_in': 2.0234131813049316}
+3) sınav: 3.9 dk
+  dalga + uzak nöron kuralı: kayıp kısa %3.2 (araştırma %3.7), uzun %3.2 (%3.5) | yeni korunan 267/268 (araştırma 267/268), Türkçe 76/76 (76/76) | eski korunan 115/117 (araştırma 116/117), Türkçe 57/59 (58/59) | 7.9 dk
+  dalga: kayıp kısa %3.1 (araştırma %3.2), uzun %2.5 (%2.1) | yeni korunan 266/268 (araştırma 267/268), Türkçe 76/76 (76/76) | eski korunan 117/117 (araştırma 117/117), Türkçe 59/59 (59/59) | 10.2 dk
+
+SONUÇ: PAKET TAMAM | 10.2 dk

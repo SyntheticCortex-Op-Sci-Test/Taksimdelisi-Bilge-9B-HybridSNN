@@ -36,7 +36,10 @@ Kaynak: `bilge/son_sinav.txt` ve `.json`; kod `src/bilge_son_sinav.py`.
 | Her darbe 8 bitlik tam sayı ekleyebiliyor | kayıp %3,7'den %3,8'e; korunan 383'ten 382'ye, Türkçe 134'ten 132'ye | ölçüldü | `bilge/elestiri_testi.txt`, satır A |
 | 8 bit sinyalli transformer | kayıp %11,9 / %17,7; korunan 378 | ölçüldü | aynı dosya, satır B1 |
 | Aynısı, susan nöronlarla | kayıp %11,1 / %15,9; korunan 374 | ölçüldü | aynı dosya, satır B2 |
-| Paket boyutu | yaklaşık 9,7 GB | **hesap, denenmedi** | |
+| Paket boyutu | 9,68 GB | ölçüldü | `bilge/paket/uretim.txt` |
+| Paketin kendisi, varsayılan ayar | 382/385, Türkçe 133/135; kayıp %3,2 (±0,8) / %3,2 (±0,3); 1,02 s/token | ölçüldü | `bilge/paket/sinama.txt` |
+| Paket, erken durma kapalı | 383/385, Türkçe 135/135; kayıp %3,1 (±0,6) / %2,5 (±0,3); 0,80 s/token | ölçüldü | `bilge/paket/sinama.txt` |
+| Paket, hızlı mod (`unpack`) | 383/385, Türkçe 135/135; kayıp %2,6 (±0,7) / %2,5 (±0,3); 0,22 s/token | ölçüldü | `bilge/paket/hiz.txt` |
 | 1. gün TurkishMMLU, eşitlikler paylaştırılınca | orijinal 420, 8 bit 416, hibrit 416, attention kuralıyla 402; hibrit − orijinal −0,4 puan [−2,0; +1,1] | hesap | `bilge/esitlik_payi.txt`, kod `src/esitlik.py` |
 | 1. günün hibriti, 16 bit puanla tekrar | yönergesiz 435, yönergeli 443 | ölçüldü, **rapora alınmadı** (78-94 eşitlik vardı) | `bilge/hibrit_yeniden_16bit_puan.txt` |
 
